@@ -2,7 +2,12 @@ import { decodeEmail } from "@/utils/string"
 import { ArrowUpRightIcon, MailIcon } from "lucide-react"
 
 import { Button } from "@/components/base/ui/button"
-import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons"
+import {
+  GitHubIcon,
+  LinkedInIcon,
+  TelegramIcon,
+  XIcon,
+} from "@/components/icons"
 import {
   Panel,
   PanelContent,
@@ -86,6 +91,25 @@ export function Contact() {
               >
                 <LinkedInIcon className="size-3.5" />
                 <span>LinkedIn</span>
+                <ArrowUpRightIcon className="size-3 text-muted-foreground" />
+              </a>
+            }
+          />
+
+          <Button
+            variant="outline"
+            size="sm"
+            className="h-9 cursor-pointer gap-2 px-3.5 font-medium"
+            nativeButton={false}
+            render={
+              <a
+                href={SOCIAL.telegram.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Telegram profile"
+              >
+                <TelegramIcon className="size-3.5" />
+                <span>Telegram</span>
                 <ArrowUpRightIcon className="size-3 text-muted-foreground" />
               </a>
             }

@@ -1,6 +1,11 @@
 import Link from "next/link"
 
-import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons"
+import {
+  GitHubIcon,
+  LinkedInIcon,
+  TelegramIcon,
+  XIcon,
+} from "@/components/icons"
 import { VerticalGridRails } from "@/components/vertical-grid-rails"
 import { SOCIAL } from "@/features/portfolio/data/social-links"
 
@@ -79,6 +84,15 @@ export function SiteFooterCad() {
               className="flex size-9 items-center justify-center text-muted-foreground transition-colors hover:text-foreground"
             >
               <LinkedInIcon className="size-3.5" />
+            </a>
+            <a
+              href={SOCIAL.telegram.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Telegram"
+              className="flex size-9 items-center justify-center text-muted-foreground transition-colors hover:text-foreground"
+            >
+              <TelegramIcon className="size-3.5" />
             </a>
           </div>
         </div>
