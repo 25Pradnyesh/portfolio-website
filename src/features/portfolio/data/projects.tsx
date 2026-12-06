@@ -1,16 +1,11 @@
-import {
-  BotIcon,
-  CompassIcon,
-  FileCheckIcon,
-  FolderCodeIcon,
-  HandshakeIcon,
-  Mic2Icon,
-  ShieldCheckIcon,
-  SproutIcon,
-} from "lucide-react"
-
+import drvLogo from "../../../../assets/design-resource-vault Logo.svg"
 import nonyLogo from "../../../../assets/nonymoney Logo.png"
+import pactLogo from "../../../../assets/pact Logo.svg"
+import penguinProtocolLogo from "../../../../assets/penguin-protocol Logo.svg"
+import penguinTraceLogo from "../../../../assets/penguin-trace Logo.svg"
+import reclaimLogo from "../../../../assets/reclaim Logo.svg"
 import vamoLogo from "../../../../assets/vamo Logo.png"
+import voiceadsLogo from "../../../../assets/voiceads Logo.svg"
 import type { Project } from "../types/projects"
 
 export const PROJECTS: Project[] = [
@@ -45,7 +40,8 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
 - Implemented a treasury with **five spending guardrails** that swaps HBAR to USDC on SaucerSwap V2 and pays the supplier through Hedera Token Service; buyers verify delivery by hash.
 - Used **ENS subnames on Sepolia** for agent discovery and logged every decision to a public **Hedera Consensus Service** evidence topic.
 - Shipped a Next.js site that replays settled runs from the Mirror Node and lets anyone **join a real group buy** with their own wallet on Hedera testnet.`,
-    icon: <HandshakeIcon />,
+    logo: pactLogo,
+    logoClassName: "object-cover",
     isExpanded: true,
   },
   {
@@ -87,7 +83,6 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
  - Validated the frontend through TypeScript, lint, and production builds, generating **19 static pages**.`,
     logo: nonyLogo,
     logoClassName: "object-cover scale-[1.25]",
-    icon: <ShieldCheckIcon />,
     isExpanded: true,
   },
   {
@@ -101,7 +96,8 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
     repository: "https://github.com/Shrysxs/monad-v3",
     skills: ["Monad Testnet", "Solidity", "Foundry", "SHA-256", "Ed25519"],
     description: `Built Penguin Trace, a tool for verifying that a downloaded file matches its publisher's release. Files are hashed in the browser, manifests are Ed25519-signed, and publisher keys and releases are committed to a registry contract on Monad Testnet.`,
-    icon: <FileCheckIcon />,
+    logo: penguinTraceLogo,
+    logoClassName: "object-cover",
     isExpanded: false,
   },
   {
@@ -136,7 +132,6 @@ VAMO is an AI-powered travel discovery and location intelligence system that ext
 - Integrated **Google Maps APIs** for location clustering, spatial organization, and interactive route generation.`,
     logo: vamoLogo,
     logoClassName: "object-contain scale-[1.4]",
-    icon: <CompassIcon />,
     isExpanded: true,
   },
   {
@@ -169,7 +164,8 @@ Decentralized AI investment syndicate integrating AI-assisted decision workflows
 - Engineered the **frontend architecture and core product logic**, translating the investment-syndicate concept into a functional decentralized application.
 - Implemented product workflows around **AI-assisted investment intelligence, decentralized coordination, and on-chain interactions**.
 - Collaborated on the rapid architecture and implementation of the MVP, taking the product from concept to a functional prototype in **under 8 hours**.`,
-    icon: <BotIcon />,
+    logo: penguinProtocolLogo,
+    logoClassName: "object-cover",
     isExpanded: false,
   },
   {
@@ -202,7 +198,8 @@ LLM-powered MarTech platform that transforms authentic customer feedback into st
 - Contributed to the development of an **LLM-driven semantic analysis pipeline** for extracting customer sentiment, recurring language, product signals, pain points, and thematic patterns from unstructured reviews.
 - Developed a **feedback-to-content generation workflow** that converts qualitative customer insights into structured marketing narratives and advertising-ready creative.
 - Collaborated on the product architecture and implementation to design, build, and deploy a **functional prototype in under 24 hours**.`,
-    icon: <Mic2Icon />,
+    logo: voiceadsLogo,
+    logoClassName: "object-cover",
     isExpanded: false,
   },
   {
@@ -235,7 +232,8 @@ Design intelligence platform for developers and designers, focused on structured
 - Engineered a responsive, production-grade interface with emphasis on **component architecture, visual systems, interaction design, and frontend performance**.
 
 **Live:** https://design-resource-vault.vercel.app/`,
-    icon: <FolderCodeIcon />,
+    logo: drvLogo,
+    logoClassName: "object-cover",
     isExpanded: false,
   },
   {
@@ -270,7 +268,8 @@ AI-powered digital wellbeing platform that transforms smartphone usage data into
 - Collaborated across product development, frontend engineering, backend infrastructure, database integration, and AI orchestration to deliver a **functional end-to-end prototype within 6 days**.
 
 **GitHub:** https://github.com/Shrysxs/wemakedevs`,
-    icon: <SproutIcon />,
+    logo: reclaimLogo,
+    logoClassName: "object-cover",
     isExpanded: false,
   },
 ]
