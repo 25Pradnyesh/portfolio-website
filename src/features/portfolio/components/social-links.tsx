@@ -9,16 +9,14 @@ import {
   type SocialName,
 } from "@/features/portfolio/data/social-links"
 
-// App-style icons: X, GitHub, LinkedIn and Discord come from the upstream
+// App-style icons: X, GitHub and LinkedIn come from the upstream
 // template's icon set; the rest are drawn to match it.
 const LINK_ICONS: Record<SocialName, string> = {
   github: "/images/link-icons/github.webp",
   linkedin: "/images/link-icons/linkedin.webp",
   x: "/images/link-icons/x.webp",
-  discord: "/images/link-icons/discord.webp",
   cal: "/images/link-icons/cal.svg",
   telegram: "/images/link-icons/telegram.svg",
-  email: "/images/link-icons/email.svg",
   resume: "/images/link-icons/resume.svg",
 }
 

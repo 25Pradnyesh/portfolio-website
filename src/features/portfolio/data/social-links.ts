@@ -42,18 +42,6 @@ export const SOCIAL = {
     href: "/resume.pdf",
     sameAs: false,
   },
-  discord: {
-    title: "Discord",
-    handle: "Pradnyesh",
-    href: "https://discord.com/users/1397630514554212554",
-    sameAs: true,
-  },
-  email: {
-    title: "Email",
-    handle: "workspace.pradnyesh@gmail.com",
-    href: "mailto:workspace.pradnyesh@gmail.com",
-    sameAs: false,
-  },
 } satisfies Record<string, SocialProfile>
 
 export type SocialName = keyof typeof SOCIAL
