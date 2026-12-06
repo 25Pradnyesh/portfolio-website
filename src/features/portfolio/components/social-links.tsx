@@ -2,98 +2,104 @@ import { addQueryParams } from "@/utils/url"
 import { ArrowUpRightIcon } from "lucide-react"
 
 import { UTM_PARAMS } from "@/config/site"
+import { cn } from "@/lib/utils"
+import { Panel } from "@/features/portfolio/components/panel"
 import { SOCIAL_ICONS } from "@/features/portfolio/components/social-link-icons"
-import { SOCIAL_LINKS } from "@/features/portfolio/data/social-links"
+import {
+  SOCIAL_LINKS,
+  type SocialName,
+} from "@/features/portfolio/data/social-links"
 
-const BRAND_COLORS: Record<string, string> = {
-  github: "#ffffff",
-  linkedin: "#0A66C2",
-  x: "#ffffff",
-  discord: "#5865F2",
-  cal: "#ffffff",
-  telegram: "#24A1DE",
-  email: "#EA4335",
-  resume: "#38BDF8",
+// Brand tile per profile: tile background, glyph color and size, and an
+// optional inner disc for marks that sit in a circle (Telegram).
+const BRAND_TILES: Record<
+  SocialName,
+  { bg: string; fg: string; icon: string; disc?: string }
+> = {
+  github: { bg: "#0d1117", fg: "#ffffff", icon: "size-[26px]" },
+  linkedin: { bg: "#ffffff", fg: "#0A66C2", icon: "size-8" },
+  x: { bg: "#000000", fg: "#ffffff", icon: "size-4" },
+  discord: { bg: "#5865F2", fg: "#ffffff", icon: "size-5" },
+  cal: { bg: "#292929", fg: "#ffffff", icon: "size-7" },
+  telegram: {
+    bg: "#ffffff",
+    fg: "#ffffff",
+    icon: "size-3.5 -translate-x-px",
+    disc: "#24A1DE",
+  },
+  email: { bg: "#EA4335", fg: "#ffffff", icon: "size-4" },
+  resume: { bg: "#1f2937", fg: "#ffffff", icon: "size-4" },
 }
 
 export function SocialLinks() {
   return (
-    <section className="border-x border-y border-white/[0.12]">
+    <Panel className="before:content-none after:content-none">
       <h2 className="sr-only">Social links</h2>
 
-      <div className="grid grid-cols-1 gap-px bg-white/[0.12] sm:grid-cols-2 lg:grid-cols-4">
-        {SOCIAL_LINKS.map((item) => {
-          const isExternal = item.href.startsWith("http")
-          const isNewTab = isExternal || item.name === "resume"
+      <div className="relative">
+        {/* Column guides: the gaps between cards show these as double rules. */}
+        <div className="pointer-events-none absolute inset-0 -z-1 grid grid-cols-2 gap-2 md:grid-cols-4">
+          <div className="border-r border-line" />
+          <div className="border-l border-line md:border-x" />
+          <div className="border-x border-line max-md:hidden" />
+          <div className="border-l border-line max-md:hidden" />
+        </div>
 
-          const href = isExternal
-            ? addQueryParams(item.href, UTM_PARAMS)
-            : item.href
+        <div className="grid grid-cols-2 gap-2 md:grid-cols-4">
+          {SOCIAL_LINKS.map((item) => {
+            const isExternal = item.href.startsWith("http")
+            const isNewTab = isExternal || item.name === "resume"
+            const href = isExternal
+              ? addQueryParams(item.href, UTM_PARAMS)
+              : item.href
+            const tile = BRAND_TILES[item.name]
 
-          const brandColor = BRAND_COLORS[item.name]
-
-          return (
-            <a
-              key={item.name}
-              href={href}
-              target={isNewTab ? "_blank" : undefined}
-              rel={isNewTab ? "noopener noreferrer" : undefined}
-              className="group relative flex min-h-[58px] items-center justify-between gap-3 bg-[#09090b] px-4 py-3.5 transition-colors duration-200 outline-none hover:bg-white/[0.035] focus-visible:bg-white/[0.055] sm:min-h-[62px] sm:px-4.5"
-            >
-              {/* Brand + label */}
-              <div className="flex min-w-0 items-center gap-3">
-                <div
-                  className="flex size-8 shrink-0 items-center justify-center rounded-lg border border-white/[0.12] bg-white/[0.045] transition-all duration-200 group-hover:border-white/[0.2] group-hover:bg-white/[0.07]"
-                  style={
-                    brandColor
-                      ? {
-                          color: brandColor,
-                        }
-                      : undefined
-                  }
-                >
-                  <span className="flex items-center justify-center [&>svg]:size-[18px] [&>svg]:shrink-0">
-                    {SOCIAL_ICONS[item.name]}
-                  </span>
+            return (
+              <a
+                key={item.name}
+                href={href}
+                target={isNewTab ? "_blank" : undefined}
+                rel={isNewTab ? "noopener" : undefined}
+                className="group flex cursor-pointer items-center gap-3 p-3 pr-2 transition-[background-color] ease-out hover:bg-accent-muted max-md:nth-[2n+1]:screen-line-top max-md:nth-[2n+1]:screen-line-bottom md:gap-4 md:p-4 md:pr-2 md:nth-[4n+1]:screen-line-top md:nth-[4n+1]:screen-line-bottom"
+              >
+                <div className="relative size-8 shrink-0">
+                  <div
+                    className="flex size-8 items-center justify-center overflow-hidden rounded-lg select-none"
+                    style={{ backgroundColor: tile.bg, color: tile.fg }}
+                  >
+                    <span
+                      className={cn(
+                        "flex items-center justify-center",
+                        tile.disc && "size-[26px] rounded-full"
+                      )}
+                      style={
+                        tile.disc ? { backgroundColor: tile.disc } : undefined
+                      }
+                    >
+                      <span
+                        className={cn(
+                          "flex items-center justify-center [&>svg]:size-full",
+                          tile.icon
+                        )}
+                      >
+                        {SOCIAL_ICONS[item.name]}
+                      </span>
+                    </span>
+                  </div>
+                  <div className="pointer-events-none absolute inset-0 rounded-lg ring-1 ring-black/10 ring-inset dark:ring-white/15" />
                 </div>
 
-                <span className="truncate font-mono text-sm font-medium tracking-tight text-foreground">
-                  {item.name === "discord"
-                    ? "Pradnyesh"
-                    : item.name === "x"
-                      ? "X"
-                      : item.name === "cal"
-                        ? "Cal.com"
-                        : item.name === "email"
-                          ? "Email"
-                          : item.name === "resume"
-                            ? "Resume"
-                            : item.name.charAt(0).toUpperCase() +
-                              item.name.slice(1)}
-                </span>
-              </div>
+                <h3 className="flex-1 truncate font-medium">{item.title}</h3>
 
-              {/* Action indicator */}
-              {isNewTab ? (
                 <ArrowUpRightIcon
-                  className="size-3.5 shrink-0 text-muted-foreground/40 transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-foreground"
-                  aria-hidden="true"
+                  className="size-4 shrink-0 text-muted-foreground transition-[rotate] duration-300 group-hover:rotate-45"
+                  aria-hidden
                 />
-              ) : (
-                <span className="shrink-0 font-mono text-[10px] tracking-wider text-muted-foreground/45 uppercase transition-colors duration-200 group-hover:text-muted-foreground/80">
-                  DIRECT
-                </span>
-              )}
-
-              {/* Subtle hover edge */}
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-white/0 transition-colors duration-200 group-hover:bg-white/[0.12]"
-              />
-            </a>
-          )
-        })}
+              </a>
+            )
+          })}
+        </div>
       </div>
-    </section>
+    </Panel>
   )
 }
