@@ -464,7 +464,7 @@ export default function ResumePage() {
           </section>
 
           {/* Projects (Page 2 in Print) */}
-          <section className="print-break-before-page pt-1 print:pt-0">
+          <section className="pt-1 print:pt-0">
             <SectionHeading title="PROJECTS" />
             <div className="space-y-3 print:space-y-1.5">
               {RESUME_PROJECTS.map((project) => (
