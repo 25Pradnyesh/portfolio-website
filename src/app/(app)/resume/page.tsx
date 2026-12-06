@@ -79,6 +79,21 @@ const RESUME_PROJECTS: ResumeProject[] = [
     tech: "Next.js, TypeScript, Python, FastAPI, Computer Vision, NLP, LLMs, Google Maps API, REST APIs",
   },
   {
+    title: "ETHGlobal Agentic Markets — PACT",
+    subtitle: "AI Agent Purchasing Coalitions · Hedera + ENS",
+    period: "12.2026",
+    links: [
+      { label: "Live", href: "https://pact-aiagents.vercel.app" },
+      { label: "GitHub", href: "https://github.com/25Pradnyesh/PACT" },
+    ],
+    bullets: [
+      "Built PACT, where autonomous AI buyer agents form purchasing coalitions to buy API credits at a volume price, with a Solidity escrow on the Hedera EVM holding buyer deposits and underwriter collateral and enforcing success, breach, and expiry outcomes.",
+      "Built buyer, underwriter, treasury, and supplier agents that sign their own transactions, with an LLM advisor gated by deterministic rules and five treasury guardrails before swapping HBAR to USDC on SaucerSwap and paying via Hedera Token Service.",
+      "Used ENS subnames on Sepolia for agent discovery, logged every decision to a Hedera Consensus Service evidence topic, and shipped a Next.js site where anyone can join a live group buy with their own wallet.",
+    ],
+    tech: "Solidity, Hedera EVM, HCS, HTS, ENS, SaucerSwap, Next.js, TypeScript, AI Agents, LLMs",
+  },
+  {
     title: "ETHGlobal Mumbai — NONY.money",
     subtitle: "Product Architecture · System Design · Frontend Engineering",
     period: "11.2026",
@@ -513,6 +528,13 @@ export default function ResumePage() {
                   Awards &amp; Hackathons
                 </h3>
                 <ul className="mt-1 list-disc space-y-1 pl-4 text-[#1f1f1f] print:mt-0.5 print:space-y-0.5 print:pl-3.5">
+                  <li>
+                    <strong className="font-semibold text-[#0f172a]">
+                      ETHGlobal Agentic Markets:
+                    </strong>{" "}
+                    PACT, AI buyer agents forming collateral-backed purchasing
+                    coalitions on Hedera and ENS (12.2026).
+                  </li>
                   <li>
                     <strong className="font-semibold text-[#0f172a]">
                       Monad Blitz Pune — Winner:

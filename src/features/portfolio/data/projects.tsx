@@ -3,6 +3,7 @@ import {
   CompassIcon,
   FileCheckIcon,
   FolderCodeIcon,
+  HandshakeIcon,
   Mic2Icon,
   ShieldCheckIcon,
   SproutIcon,
@@ -13,6 +14,40 @@ import vamoLogo from "../../../../assets/vamo Logo.png"
 import type { Project } from "../types/projects"
 
 export const PROJECTS: Project[] = [
+  {
+    id: "pact-ethglobal-agentic-markets",
+    title: "PACT ETHGlobal Agentic Markets",
+    period: {
+      start: "12.2026",
+      end: "12.2026",
+    },
+    link: "https://pact-aiagents.vercel.app",
+    repository: "https://github.com/25Pradnyesh/PACT",
+    skills: [
+      "AI Agents",
+      "Hedera",
+      "Solidity",
+      "ENS",
+      "Next.js",
+      "TypeScript",
+      "LLMs",
+      "Smart Contracts",
+      "DeFi",
+    ],
+    description: `**ETHGlobal Agentic Markets Hackathon · 12.2026**
+
+**Buy together. Spend less. Guarantee execution.**
+
+Autonomous AI buyer agents form purchasing coalitions to buy market-data API credits at a volume price, backed by underwriter collateral, verified savings, and on-chain evidence.
+
+- Built **PactEscrow**, a Solidity escrow on the Hedera EVM that holds buyer deposits and underwriter collateral and enforces the coalition lifecycle with success, breach, and expiry outcomes.
+- Built buyer, underwriter, treasury, and supplier **agents that sign their own transactions**, with an AI advisor (Gemini or Claude) whose proposals deterministic rules can veto, so an LLM can never move money past the limits.
+- Implemented a treasury with **five spending guardrails** that swaps HBAR to USDC on SaucerSwap V2 and pays the supplier through Hedera Token Service; buyers verify delivery by hash.
+- Used **ENS subnames on Sepolia** for agent discovery and logged every decision to a public **Hedera Consensus Service** evidence topic.
+- Shipped a Next.js site that replays settled runs from the Mirror Node and lets anyone **join a real group buy** with their own wallet on Hedera testnet.`,
+    icon: <HandshakeIcon />,
+    isExpanded: true,
+  },
   {
     id: "Nony.Money ethglobal-mumbai",
     title: "Nony.Money ETHGlobal Mumbai",
