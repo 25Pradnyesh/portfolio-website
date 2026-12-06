@@ -1,7 +1,21 @@
 import { cn } from "@/lib/utils"
+import { IconTile } from "@/components/ui/icon-tile"
 
-// Kept under the IntroItem* slot naming; the tile itself is shared site-wide.
-export { IconTile as IntroItemIcon } from "@/components/ui/icon-tile"
+// Overview rows use a larger tile than the site-wide default.
+export function IntroItemIcon({
+  className,
+  ...props
+}: React.ComponentProps<typeof IconTile>) {
+  return (
+    <IconTile
+      className={cn(
+        "size-8 rounded-lg border-zinc-200 bg-zinc-100 text-foreground/80 dark:border-white/15 dark:bg-white/[0.07] [&_svg:not([class*='size-'])]:size-4",
+        className
+      )}
+      {...props}
+    />
+  )
+}
 
 export function IntroItem({
   className,
