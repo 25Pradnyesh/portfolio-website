@@ -1,8 +1,7 @@
-import { FileTextIcon, MailIcon } from "lucide-react"
+import { FileTextIcon } from "lucide-react"
 
 import {
   CalIcon,
-  DiscordIcon,
   GitHubIcon,
   LinkedInIcon,
   TelegramIcon,
@@ -19,9 +18,7 @@ export const SOCIAL_ICONS: Record<SocialName, React.JSX.Element> = {
   github: <GitHubIcon />,
   linkedin: <LinkedInIcon />,
   x: <XIcon />,
-  discord: <DiscordIcon />,
   cal: <CalIcon />,
   telegram: <TelegramIcon />,
-  email: <MailIcon />,
   resume: <FileTextIcon />,
 }
