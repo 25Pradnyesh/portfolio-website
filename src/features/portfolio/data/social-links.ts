@@ -6,28 +6,16 @@ import type { SocialProfile } from "@/features/portfolio/types/social-links"
  * so adding a profile here forces the icon map to stay in sync at compile time.
  */
 export const SOCIAL = {
-  github: {
-    title: "GitHub",
-    handle: "25Pradnyesh",
-    href: "https://github.com/25Pradnyesh",
-    sameAs: true,
-  },
-  linkedin: {
-    title: "LinkedIn",
-    handle: "pradnyesh-s",
-    href: "https://www.linkedin.com/in/pradnyesh-s/",
-    sameAs: true,
-  },
   x: {
     title: "X",
     handle: "@Pradnyesh_25",
     href: "https://x.com/Pradnyesh_25",
     sameAs: true,
   },
-  discord: {
-    title: "Discord",
-    handle: "Pradnyesh",
-    href: "https://discord.com/users/1397630514554212554",
+  github: {
+    title: "GitHub",
+    handle: "25Pradnyesh",
+    href: "https://github.com/25Pradnyesh",
     sameAs: true,
   },
   cal: {
@@ -36,22 +24,34 @@ export const SOCIAL = {
     href: "https://cal.com/pradnyesh",
     sameAs: false,
   },
+  linkedin: {
+    title: "LinkedIn",
+    handle: "pradnyesh-s",
+    href: "https://www.linkedin.com/in/pradnyesh-s/",
+    sameAs: true,
+  },
   telegram: {
     title: "Telegram",
     handle: "@Pradnyesh_25",
     href: "https://t.me/Pradnyesh_25",
     sameAs: false,
   },
-  email: {
-    title: "Email",
-    handle: "workspace.pradnyesh@gmail.com",
-    href: "mailto:workspace.pradnyesh@gmail.com",
-    sameAs: false,
-  },
   resume: {
     title: "Resume",
     handle: "Resume",
     href: "/resume.pdf",
+    sameAs: false,
+  },
+  discord: {
+    title: "Discord",
+    handle: "Pradnyesh",
+    href: "https://discord.com/users/1397630514554212554",
+    sameAs: true,
+  },
+  email: {
+    title: "Email",
+    handle: "workspace.pradnyesh@gmail.com",
+    href: "mailto:workspace.pradnyesh@gmail.com",
     sameAs: false,
   },
 } satisfies Record<string, SocialProfile>
