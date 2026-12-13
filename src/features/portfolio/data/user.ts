@@ -3,7 +3,7 @@ import type { User } from "@/features/portfolio/types/user"
 export const USER: User = {
   firstName: "Pradnyesh",
   lastName: "S.",
-  displayName: "Pradnyesh",
+  displayName: "Pradnyesh S",
   username: "25Pradnyesh",
   gender: "male",
   pronouns: "he/him",
