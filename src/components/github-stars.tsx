@@ -15,6 +15,12 @@ type GitHubStarsProps = {
 }
 
 export function GitHubStars({ repo, stargazersCount }: GitHubStarsProps) {
+  // A "0" star count reads as a negative signal, so link to the profile instead.
+  const hasStars = stargazersCount > 0
+  const href = hasStars
+    ? `https://github.com/${repo}`
+    : `https://github.com/${repo.split("/")[0]}`
+
   return (
     <Tooltip>
       <TooltipTrigger
@@ -26,7 +32,7 @@ export function GitHubStars({ repo, stargazersCount }: GitHubStarsProps) {
             nativeButton={false}
             render={
               <a
-                href={addQueryParams(`https://github.com/${repo}`, UTM_PARAMS)}
+                href={addQueryParams(href, UTM_PARAMS)}
                 target="_blank"
                 rel="noopener"
               >
@@ -37,21 +43,26 @@ export function GitHubStars({ repo, stargazersCount }: GitHubStarsProps) {
                   />
                 </svg>
 
-                <span
-                  className="text-[0.8125rem]/none text-muted-foreground tabular-nums"
-                  style={{ textBox: "trim-end cap alphabetic" }}
-                >
-                  {formatCompactNumber(stargazersCount).toLowerCase()}
-                </span>
-
-                <span className="sr-only">GitHub stars</span>
+                {hasStars ? (
+                  <>
+                    <span
+                      className="text-[0.8125rem]/none text-muted-foreground tabular-nums"
+                      style={{ textBox: "trim-end cap alphabetic" }}
+                    >
+                      {formatCompactNumber(stargazersCount).toLowerCase()}
+                    </span>
+                    <span className="sr-only">GitHub stars</span>
+                  </>
+                ) : (
+                  <span className="sr-only">GitHub profile</span>
+                )}
               </a>
             }
           />
         }
       />
       <TooltipContent className="tabular-nums">
-        {formatNumber(stargazersCount)} stars
+        {hasStars ? `${formatNumber(stargazersCount)} stars` : "GitHub profile"}
       </TooltipContent>
     </Tooltip>
   )
