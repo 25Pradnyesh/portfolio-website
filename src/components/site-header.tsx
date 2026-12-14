@@ -9,7 +9,7 @@ import blocks from "@/registry/__blocks__.json"
 import { BOOKMARKS } from "@/features/bookmark/data"
 import { sortBookmarksNewestFirst } from "@/features/bookmark/lib/sort"
 import type { BookmarkPreview } from "@/features/bookmark/types"
-import { getAllDocs } from "@/features/doc/data/documents"
+import { getAllDocs, getBlogPosts } from "@/features/doc/data/documents"
 import type { DocPreview } from "@/features/doc/types/document"
 
 const CommandMenu = dynamic(() => import("@/components/command-menu"))
@@ -39,7 +39,7 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-3 sm:gap-4">
           <NavItem href="/">Home</NavItem>
-          <NavItem href="/blog">Blog</NavItem>
+          {getBlogPosts().length > 0 && <NavItem href="/blog">Blog</NavItem>}
           <CommandMenu
             docs={docPreviews}
             blocks={blocks}
