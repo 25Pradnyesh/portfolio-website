@@ -20,6 +20,8 @@ export type Project = {
   linkLabel?: string
   /** Source code repository URL (e.g. GitHub). */
   repository?: string
+  /** Hackathon showcase URL (e.g. an ETHGlobal showcase page). */
+  showcase?: string
   /** Tags/technologies for chips or filtering. */
   skills: string[]
   /** Optional rich description; Markdown and line breaks supported. */
