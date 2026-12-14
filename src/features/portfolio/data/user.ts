@@ -7,7 +7,7 @@ export const USER: User = {
   username: "25Pradnyesh",
   gender: "male",
   pronouns: "he/him",
-  bio: "AI Engineer & Full-Stack Developer building intelligent products, AI systems and polished digital experiences.",
+  bio: "AI Product Engineer and Full-Stack Developer (B.E. 2027) open to internships and full-time roles. Builds AI agents, LLM apps and Web3 products with Next.js, TypeScript and Python.",
   flipSentences: [
     "AI Product Engineer · Full-Stack Developer",
     "AI Systems Builder",
@@ -19,7 +19,7 @@ export const USER: User = {
   phoneNumberB64: "",
   emailB64: "d29ya3NwYWNlLnByYWRueWVzaEBnbWFpbC5jb20=", // base64 encoded workspace.pradnyesh@gmail.com
   website: "https://github.com/25Pradnyesh",
-  jobTitle: "AI Systems Builder",
+  jobTitle: "AI Product Engineer · Full-Stack Developer",
   jobs: [
     {
       title: "AI Product Engineer · Full-Stack Developer",
@@ -47,7 +47,18 @@ export const USER: User = {
     "25pradnyesh",
     "vamo",
     "ai engineer",
+    "ai product engineer",
     "full-stack developer",
+    "software engineer intern",
+    "ai engineer intern",
+    "full-stack developer intern",
+    "internship",
+    "entry-level software engineer",
+    "next.js developer",
+    "typescript developer",
+    "python developer",
+    "llm",
+    "ai agents",
     "machine learning",
     "generative ai",
     "pune",
