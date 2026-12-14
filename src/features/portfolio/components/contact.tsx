@@ -1,5 +1,10 @@
 import { decodeEmail } from "@/utils/string"
-import { ArrowUpRightIcon, MailIcon } from "lucide-react"
+import {
+  ArrowUpRightIcon,
+  CalendarIcon,
+  FileTextIcon,
+  MailIcon,
+} from "lucide-react"
 
 import { Button } from "@/components/base/ui/button"
 import {
@@ -34,10 +39,10 @@ export function Contact() {
 
       <PanelContent className="space-y-6">
         <p className="max-w-xl text-sm/relaxed text-pretty text-muted-foreground">
-          I am always interested in discussing AI systems, autonomous agents,
-          full-stack engineering, and new opportunities. If you are working on
-          something exciting or want to connect, feel free to reach out
-          directly.
+          I&apos;m looking for software engineering, AI engineering and
+          full-stack internships or full-time roles, remote or on-site. If your
+          team is hiring, email me or book a short call. My resume has the
+          details.
         </p>
 
         <div className="flex flex-wrap items-center gap-2.5">
@@ -54,6 +59,44 @@ export function Contact() {
               >
                 <MailIcon className="size-4" />
                 <span>Send Email</span>
+              </a>
+            }
+          />
+
+          <Button
+            variant="outline"
+            size="sm"
+            className="h-9 cursor-pointer gap-2 px-3.5 font-medium"
+            nativeButton={false}
+            render={
+              <a
+                href={SOCIAL.resume.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open resume (PDF)"
+              >
+                <FileTextIcon className="size-3.5" />
+                <span>Resume</span>
+                <ArrowUpRightIcon className="size-3 text-muted-foreground" />
+              </a>
+            }
+          />
+
+          <Button
+            variant="outline"
+            size="sm"
+            className="h-9 cursor-pointer gap-2 px-3.5 font-medium"
+            nativeButton={false}
+            render={
+              <a
+                href={SOCIAL.cal.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Book a call on Cal.com"
+              >
+                <CalendarIcon className="size-3.5" />
+                <span>Book a call</span>
+                <ArrowUpRightIcon className="size-3 text-muted-foreground" />
               </a>
             }
           />
