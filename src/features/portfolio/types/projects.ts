@@ -16,6 +16,8 @@ export type Project = {
   }
   /** Public URL (site, repository, demo, or video). */
   link?: string
+  /** Label for the live link, e.g. "Try demo". Shown as a visible button. */
+  linkLabel?: string
   /** Source code repository URL (e.g. GitHub). */
   repository?: string
   /** Tags/technologies for chips or filtering. */
