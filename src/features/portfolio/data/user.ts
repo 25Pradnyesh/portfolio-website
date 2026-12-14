@@ -20,6 +20,9 @@ export const USER: User = {
   emailB64: "d29ya3NwYWNlLnByYWRueWVzaEBnbWFpbC5jb20=", // base64 encoded workspace.pradnyesh@gmail.com
   website: "https://github.com/25Pradnyesh",
   jobTitle: "AI Product Engineer · Full-Stack Developer",
+  openTo: "Open to internships & full-time roles",
+  graduation:
+    "B.E. Electronics & Computer Engg. (AI/ML Honors) · SPPU · Class of 2027",
   jobs: [
     {
       title: "AI Product Engineer · Full-Stack Developer",

@@ -1,9 +1,11 @@
 import { urlToName } from "@/utils/url"
 import {
+  GraduationCapIcon,
   LinkIcon,
   MapPinIcon,
   MarsIcon,
   NonBinaryIcon,
+  SparklesIcon,
   VenusIcon,
 } from "lucide-react"
 
@@ -37,6 +39,30 @@ export function Overview() {
             experienceId={job.experienceId}
           />
         ))}
+
+        {USER.openTo && (
+          <IntroItem className="sm:col-span-2">
+            <IntroItemIcon>
+              <SparklesIcon />
+            </IntroItemIcon>
+            <IntroItemContent>
+              <span className="font-medium">{USER.openTo}</span>
+              <span aria-hidden className="text-muted-foreground">
+                {" · "}
+              </span>
+              <IntroItemLink href="/resume.pdf">View resume</IntroItemLink>
+            </IntroItemContent>
+          </IntroItem>
+        )}
+
+        {USER.graduation && (
+          <IntroItem className="sm:col-span-2">
+            <IntroItemIcon>
+              <GraduationCapIcon />
+            </IntroItemIcon>
+            <IntroItemContent>{USER.graduation}</IntroItemContent>
+          </IntroItem>
+        )}
 
         <IntroItem>
           <IntroItemIcon>
