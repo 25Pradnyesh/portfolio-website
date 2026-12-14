@@ -53,6 +53,7 @@ VAMO is an AI-powered travel discovery and location intelligence system that ext
     },
     link: "https://pact-aiagents.vercel.app",
     repository: "https://github.com/25Pradnyesh/PACT",
+    showcase: "https://ethglobal.com/showcase/pact-d6xcd",
     skills: [
       "AI Agents",
       "Hedera",
