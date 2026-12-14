@@ -87,7 +87,7 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
       end: "07.11.2026",
     },
     link: "https://nony.money",
-    repository: "https://ethglobal.com/showcase/nony-m  oney-rmbfi",
+    showcase: "https://ethglobal.com/showcase/nony-money-rmbfi",
     skills: [
       "Next.js",
       "React",

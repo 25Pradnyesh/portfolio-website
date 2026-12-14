@@ -2,6 +2,7 @@ import Image from "next/image"
 import { addQueryParams } from "@/utils/url"
 import {
   ArrowUpRightIcon,
+  AwardIcon,
   BoxIcon,
   ExternalLinkIcon,
   InfinityIcon,
@@ -152,6 +153,27 @@ export function ProjectItem({
                 </TooltipContent>
               </Tooltip>
             )}
+
+            {project.showcase && (
+              <Tooltip>
+                <TooltipTrigger
+                  render={
+                    <a
+                      className="relative flex size-6 shrink-0 items-center justify-center text-muted-foreground after:absolute after:-inset-2 hover:text-foreground"
+                      href={addQueryParams(project.showcase, UTM_PARAMS)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${project.title} on ETHGlobal Showcase`}
+                    >
+                      <AwardIcon className="pointer-events-none size-4" />
+                    </a>
+                  }
+                />
+                <TooltipContent>
+                  <p>ETHGlobal Showcase</p>
+                </TooltipContent>
+              </Tooltip>
+            )}
           </div>
 
           <div className="shrink-0 text-muted-foreground [&_svg]:size-4">
@@ -168,7 +190,7 @@ export function ProjectItem({
             </div>
           )}
 
-          {(liveUrl || repoUrl) && (
+          {(liveUrl || repoUrl || project.showcase) && (
             <div className="flex flex-wrap items-center gap-4 text-sm">
               {liveUrl && (
                 <a
@@ -190,6 +212,17 @@ export function ProjectItem({
                 >
                   <GitHubIcon className="size-3.5" />
                   <span>Repository</span>
+                </a>
+              )}
+              {project.showcase && (
+                <a
+                  href={addQueryParams(project.showcase, UTM_PARAMS)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-muted-foreground link hover:text-foreground"
+                >
+                  <AwardIcon className="size-3.5" />
+                  <span>ETHGlobal Showcase</span>
                 </a>
               )}
             </div>
