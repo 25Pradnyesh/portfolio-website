@@ -3,9 +3,10 @@ import type { Metadata } from "next"
 import { ResumeActions } from "./resume-actions"
 
 export const metadata: Metadata = {
-  title: "Resume — Pradnyesh Shejwal | Product Engineer",
+  title:
+    "Resume — Pradnyesh Shejwal | AI Product Engineer · Full-Stack Developer",
   description:
-    "Resume of Pradnyesh Shejwal — Product Engineer focused on frontend engineering, applied AI, and Web3 applications, based in Mumbai and Pune, India.",
+    "Resume of Pradnyesh Shejwal — AI Product Engineer and Full-Stack Developer (B.E. 2027) open to internships and full-time roles, based in Mumbai and Pune, India.",
   alternates: {
     canonical: "/resume",
   },
@@ -261,7 +262,7 @@ export default function ResumePage() {
             PRADNYESH SHEJWAL
           </h1>
           <p className="mt-1 text-[10pt] font-semibold tracking-[0.01em] text-[#13315b] sm:text-[10.5pt] print:mt-0.5 print:text-[10pt]">
-            Product Engineer | Frontend, AI &amp; Web3
+            AI Product Engineer | Full-Stack · AI · Web3
           </p>
 
           <div className="mt-2 space-y-1 text-[8.3pt] text-[#525252] print:mt-1.5 print:space-y-0.5 print:text-[8.2pt]">
@@ -339,7 +340,7 @@ export default function ResumePage() {
           <section className="print-break-inside-avoid">
             <SectionHeading title="PROFESSIONAL SUMMARY" />
             <p className="text-[#1f1f1f]">
-              Product engineer building end-to-end web applications across
+              AI product engineer building end-to-end web applications across
               frontend engineering, applied AI, and Web3. Works primarily with
               React, Next.js, TypeScript, and Python to take ideas from concept
               to working software through modular UI architecture, API
@@ -347,7 +348,9 @@ export default function ResumePage() {
               extraction pipelines, wallet-connected Ethereum interfaces, and
               cryptographic file-verification tools, with rapid prototyping
               demonstrated across hackathons including a win at Monad Blitz Pune
-              and frontend engineering at ETHGlobal Mumbai.
+              and frontend engineering at ETHGlobal Mumbai. Open to software
+              engineering, AI and full-stack internships and full-time roles
+              (graduating 2027).
             </p>
           </section>
 
