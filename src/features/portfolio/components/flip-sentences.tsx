@@ -26,6 +26,10 @@ export function FlipSentences({
   const [fontSizes, setFontSizes] = useState<number[]>(() =>
     children.map(() => DEFAULT_FONT_SIZE)
   )
+  // Sentences too long to fit even at MIN_FONT_SIZE wrap instead of clipping.
+  const [wraps, setWraps] = useState<boolean[]>(() => children.map(() => false))
+  // Line count of the tallest wrapped sentence, so the row keeps one height.
+  const [maxLines, setMaxLines] = useState(1)
 
   const updateFontSizes = useCallback(() => {
     const container = containerRef.current
@@ -63,6 +67,25 @@ export function FlipSentences({
 
       return fitted
     })
+
+    const calculatedWraps = children.map((_, i) => {
+      const width = measureRefs.current[i]?.getBoundingClientRect().width ?? 0
+      return width * (MIN_FONT_SIZE / DEFAULT_FONT_SIZE) > usableWidth
+    })
+    const lines = children.map((_, i) => {
+      const width = measureRefs.current[i]?.getBoundingClientRect().width ?? 0
+      return calculatedWraps[i]
+        ? Math.ceil((width * (MIN_FONT_SIZE / DEFAULT_FONT_SIZE)) / usableWidth)
+        : 1
+    })
+    setMaxLines(Math.max(1, ...lines))
+
+    setWraps((prev) =>
+      prev.length === calculatedWraps.length &&
+      prev.every((w, idx) => w === calculatedWraps[idx])
+        ? prev
+        : calculatedWraps
+    )
 
     setFontSizes((prev) => {
       const isSame =
@@ -103,12 +126,17 @@ export function FlipSentences({
       ref={containerRef}
       {...props}
       className={cn("flex min-w-0 items-center", className)}
+      style={
+        maxLines > 1
+          ? { minHeight: `calc(${maxLines * MIN_FONT_SIZE * 1.5}px + 0.5rem)` }
+          : undefined
+      }
     >
       <TextFlip
         className="min-w-0 shimmer font-mono whitespace-nowrap text-muted-foreground shimmer-duration-1500 shimmer-once not-dark:shimmer-color-foreground"
         style={(index) => ({
           fontSize: `${fontSizes[index] ?? DEFAULT_FONT_SIZE}px`,
-          whiteSpace: "nowrap",
+          whiteSpace: wraps[index] ? "normal" : "nowrap",
         })}
         interval={3}
         play={isPageInView && isInView}
