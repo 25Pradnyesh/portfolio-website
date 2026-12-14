@@ -12,8 +12,10 @@ import { AWARDS } from "@/features/portfolio/data/awards"
 
 import { AwardItem } from "./award-item"
 
+// Wins first, then newest first.
 const SORTED_AWARDS = [...AWARDS].sort((a, b) => {
-  return compareDesc(new Date(a.date), new Date(b.date))
+  const winDiff = Number(b.prize === "Winner") - Number(a.prize === "Winner")
+  return winDiff || compareDesc(new Date(a.date), new Date(b.date))
 })
 
 const ID = "awards"
@@ -23,7 +25,7 @@ export function Awards() {
     <Panel id={ID}>
       <PanelHeader>
         <PanelTitle>
-          <a href={`#${ID}`}>Awards</a>
+          <a href={`#${ID}`}>Awards &amp; hackathons</a>
           <PanelTitleSup>({AWARDS.length})</PanelTitleSup>
           <PanelTitleCopy id={ID} />
         </PanelTitle>

@@ -171,7 +171,7 @@ const PORTFOLIO_LINKS: CommandLinkItem[] = [
     icon: <GraduationCapIcon />,
   },
   {
-    title: "Awards",
+    title: "Awards & hackathons",
     href: "/#awards",
     kind: "page",
     icon: <CrownIcon />,
