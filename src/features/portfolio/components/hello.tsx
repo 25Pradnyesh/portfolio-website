@@ -35,44 +35,48 @@ export function Hello() {
         </p>
 
         <ul className="space-y-3 pt-1 text-sm/relaxed text-muted-foreground sm:text-[14px]/relaxed">
-          <li className="flex items-start gap-2.5">
-            <span
-              className="mt-2 size-1.5 shrink-0 rounded-full bg-muted-foreground/50"
-              aria-hidden
-            />
-            <span>
-              <strong className="font-medium text-foreground">
-                Creator of VAMO
-              </strong>
-              , an AI-powered travel discovery and location intelligence system
-              that extracts destinations and landmarks from social media reels
-              and captions and organizes them into{" "}
-              <strong className="font-medium text-foreground">
-                Google Maps
-              </strong>{" "}
-              with location clustering and interactive route generation.
-            </span>
-          </li>
-          <li className="flex items-start gap-2.5">
-            <span
-              className="mt-2 size-1.5 shrink-0 rounded-full bg-muted-foreground/50"
-              aria-hidden
-            />
-            <span>
-              Deepening my expertise in{" "}
-              <strong className="font-medium text-foreground">
-                Machine Learning, Generative AI, AI Agents, LLMs, and Deep
-                Learning
-              </strong>
-              , with a focus on turning complex ideas into{" "}
-              <strong className="font-medium text-foreground">
-                practical, reliable, and useful products
-              </strong>
-              .
-            </span>
-          </li>
+          <Bullet>
+            <Strong>Built VAMO</Strong>, an AI travel discovery app that turns
+            social media reels and captions into mapped places, using computer
+            vision, NLP and LLMs with a Google Maps route planner.
+          </Bullet>
+          <Bullet>
+            <Strong>Won Monad Blitz Pune</Strong> and shipped{" "}
+            <Strong>PACT</Strong> (AI buyer agents with on-chain escrow on
+            Hedera) at ETHGlobal Agentic Markets and the{" "}
+            <Strong>NONY.money</Strong> frontend at ETHGlobal Mumbai, each built
+            in a hackathon.
+          </Bullet>
+          <Bullet>
+            Comfortable across the stack: product UI in{" "}
+            <Strong>React and Next.js</Strong>, APIs in{" "}
+            <Strong>FastAPI and Node.js</Strong>, data in{" "}
+            <Strong>PostgreSQL and Supabase</Strong>, and smart contracts in{" "}
+            <Strong>Solidity</Strong>.
+          </Bullet>
+          <Bullet>
+            <Strong>Looking for</Strong> software engineering, AI engineering
+            and full-stack internships or full-time roles, remote or on-site.
+            B.E. graduating in 2027.
+          </Bullet>
         </ul>
       </PanelContent>
     </Panel>
   )
+}
+
+function Bullet({ children }: { children: React.ReactNode }) {
+  return (
+    <li className="flex items-start gap-2.5">
+      <span
+        className="mt-2 size-1.5 shrink-0 rounded-full bg-muted-foreground/50"
+        aria-hidden
+      />
+      <span>{children}</span>
+    </li>
+  )
+}
+
+function Strong({ children }: { children: React.ReactNode }) {
+  return <strong className="font-medium text-foreground">{children}</strong>
 }
