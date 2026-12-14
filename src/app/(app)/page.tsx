@@ -6,6 +6,7 @@ import { JsonLdScript } from "@/lib/json-ld"
 import { absoluteUrl } from "@/lib/utils"
 import { SectionDivider } from "@/components/section-divider"
 import { VerticalGridRails } from "@/components/vertical-grid-rails"
+import { getBlogPosts } from "@/features/doc/data/documents"
 import { Awards } from "@/features/portfolio/components/awards"
 import { Blog } from "@/features/portfolio/components/blog"
 import { Contact } from "@/features/portfolio/components/contact"
@@ -65,9 +66,14 @@ export default function HomePage() {
           <SectionDivider />
 
           <Contact />
-          <SectionDivider />
 
-          <Blog />
+          {/* Hidden until there are posts, so visitors don't see an empty section. */}
+          {getBlogPosts().length > 0 && (
+            <>
+              <SectionDivider />
+              <Blog />
+            </>
+          )}
         </div>
       </div>
     </>
