@@ -9,8 +9,7 @@ export const USER: User = {
   pronouns: "he/him",
   bio: "AI Engineer & Full-Stack Developer building intelligent products, AI systems and polished digital experiences.",
   flipSentences: [
-    "ML Engineer",
-    "Full-Stack Developer",
+    "AI Product Engineer · Full-Stack Developer",
     "AI Systems Builder",
     "I build things that make the world a little more valuable than I found it.",
     "I'm interested in problems where creating value is the objective, not capturing it.",
@@ -23,12 +22,12 @@ export const USER: User = {
   jobTitle: "AI Systems Builder",
   jobs: [
     {
-      title: "ML Engineer & Full-Stack Developer",
+      title: "AI Product Engineer · Full-Stack Developer",
       company: "Independent Builder",
       website: "https://github.com/25Pradnyesh",
     },
   ],
-  about: `**ML Engineer & Full-Stack Developer** building intelligent, user-centric products across **Machine Learning, AI, and modern web technologies**, with hands-on experience in **Python, Next.js, React, TypeScript, FastAPI, Node.js, and Supabase**.
+  about: `**AI Product Engineer · Full-Stack Developer** building intelligent, user-centric products across **Machine Learning, AI, and modern web technologies**, with hands-on experience in **Python, Next.js, React, TypeScript, FastAPI, Node.js, and Supabase**.
 
 - **Creator of VAMO**, an AI-powered travel discovery and location intelligence system that extracts destinations and landmarks from social media reels and captions and organizes them into **Google Maps** with location clustering and interactive route generation.
 - Deepening my expertise in **Machine Learning, Generative AI, AI Agents, LLMs, and Deep Learning**, with a focus on turning complex ideas into **practical, reliable, and useful products**.`,

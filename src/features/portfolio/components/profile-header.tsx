@@ -35,16 +35,22 @@ export function ProfileHeader() {
           )}
         </div>
 
-        <FlipSentences className="h-9 min-w-0 border-t border-line py-1 pr-3 pl-4 whitespace-nowrap sm:h-9 sm:pr-4">
+        <FlipSentences className="min-h-9 min-w-0 border-t border-line py-1 pr-3 pl-4 whitespace-nowrap sm:h-9 sm:pr-4">
           {USER.flipSentences}
         </FlipSentences>
 
-        <div className="flex items-center gap-1 border-t border-line py-1.5 pl-4 font-mono text-[11px] tracking-wider text-muted-foreground/60 uppercase">
+        <div className="flex flex-wrap items-center gap-x-1 gap-y-0.5 border-t border-line py-1.5 pr-3 pl-4 font-mono text-[11px] tracking-wider text-muted-foreground/60 uppercase">
           <MapPinIcon
             className="size-3 shrink-0 text-muted-foreground/50"
             aria-hidden
           />
-          <span className="min-w-0 break-words">{USER.address}</span>
+          <span className="whitespace-nowrap">{USER.address}</span>
+          <span aria-hidden className="text-muted-foreground/40">
+            ·
+          </span>
+          <span className="shrink-0 text-emerald-600 dark:text-emerald-400/80">
+            Open to remote
+          </span>
         </div>
       </div>
     </div>

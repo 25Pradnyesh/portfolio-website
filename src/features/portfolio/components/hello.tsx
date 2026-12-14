@@ -21,7 +21,7 @@ export function Hello() {
       <PanelContent className="space-y-4 px-5 py-5 sm:px-6 sm:py-6">
         <p className="text-sm/relaxed font-normal text-foreground/90 sm:text-[15px]/relaxed">
           <strong className="font-semibold text-foreground">
-            ML Engineer &amp; Full-Stack Developer
+            AI Product Engineer · Full-Stack Developer
           </strong>{" "}
           building intelligent, user-centric products across{" "}
           <strong className="font-semibold text-foreground">
