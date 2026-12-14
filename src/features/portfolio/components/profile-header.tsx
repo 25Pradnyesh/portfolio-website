@@ -49,7 +49,7 @@ export function ProfileHeader() {
             ·
           </span>
           <span className="shrink-0 text-emerald-600 dark:text-emerald-400/80">
-            Open to remote
+            Open to work · Remote
           </span>
         </div>
       </div>

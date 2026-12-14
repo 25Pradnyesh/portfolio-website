@@ -23,6 +23,10 @@ export type User = {
   website: string
   /** Primary/current role shown on profile */
   jobTitle: string
+  /** What roles you're open to, shown near the top for recruiters */
+  openTo?: string
+  /** Degree and graduation year, shown near the top for recruiters */
+  graduation?: string
   /** Work history entries */
   jobs: {
     title: string
