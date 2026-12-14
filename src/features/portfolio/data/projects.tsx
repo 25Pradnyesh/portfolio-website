@@ -10,6 +10,41 @@ import type { Project } from "../types/projects"
 
 export const PROJECTS: Project[] = [
   {
+    id: "vamo",
+    title: "VAMO — AI-Powered Travel Discovery & Location Intelligence",
+    period: {
+      start: "06.2026",
+      end: "12.2026",
+    },
+    link: "https://vamo-xi.vercel.app/",
+    linkLabel: "Try demo",
+    repository: "https://github.com/25Pradnyesh/Travel-AI-",
+    skills: [
+      "Python",
+      "FastAPI",
+      "Next.js",
+      "TypeScript",
+      "Computer Vision",
+      "NLP",
+      "LLMs",
+      "Information Extraction",
+      "Semantic Parsing",
+      "Geospatial Processing",
+      "Google Maps API",
+      "REST APIs",
+    ],
+    description: `**Independent Project · 06.2026—12.2026**
+
+VAMO is an AI-powered travel discovery and location intelligence system that extracts, resolves, and maps geographic information from social media content.
+
+- Built a **multimodal extraction pipeline** combining computer vision, NLP, and LLMs to identify destinations, landmarks, and geographic context from social media reels and captions.
+- Developed **location resolution, verification, and structured transformation** workflows to convert unstructured social media signals into verified place records.
+- Integrated **Google Maps APIs** for location clustering, spatial organization, and interactive route generation.`,
+    logo: vamoLogo,
+    logoClassName: "object-contain scale-[1.4]",
+    isExpanded: true,
+  },
+  {
     id: "pact-ethglobal-agentic-markets",
     title: "PACT ETHGlobal Agentic Markets",
     period: {
@@ -99,40 +134,6 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
     logo: penguinTraceLogo,
     logoClassName: "object-cover",
     isExpanded: false,
-  },
-  {
-    id: "vamo",
-    title: "VAMO — AI-Powered Travel Discovery & Location Intelligence",
-    period: {
-      start: "06.2026",
-      end: "12.2026",
-    },
-    link: "https://vamo-xi.vercel.app/",
-    repository: "https://github.com/25Pradnyesh/Travel-AI-",
-    skills: [
-      "Python",
-      "FastAPI",
-      "Next.js",
-      "TypeScript",
-      "Computer Vision",
-      "NLP",
-      "LLMs",
-      "Information Extraction",
-      "Semantic Parsing",
-      "Geospatial Processing",
-      "Google Maps API",
-      "REST APIs",
-    ],
-    description: `**Independent Project · 06.2026—12.2026**
-
-VAMO is an AI-powered travel discovery and location intelligence system that extracts, resolves, and maps geographic information from social media content.
-
-- Built a **multimodal extraction pipeline** combining computer vision, NLP, and LLMs to identify destinations, landmarks, and geographic context from social media reels and captions.
-- Developed **location resolution, verification, and structured transformation** workflows to convert unstructured social media signals into verified place records.
-- Integrated **Google Maps APIs** for location clustering, spatial organization, and interactive route generation.`,
-    logo: vamoLogo,
-    logoClassName: "object-contain scale-[1.4]",
-    isExpanded: true,
   },
   {
     id: "penguin-protocol",

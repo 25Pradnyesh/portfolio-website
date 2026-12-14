@@ -1,6 +1,11 @@
 import Image from "next/image"
 import { addQueryParams } from "@/utils/url"
-import { BoxIcon, ExternalLinkIcon, InfinityIcon } from "lucide-react"
+import {
+  ArrowUpRightIcon,
+  BoxIcon,
+  ExternalLinkIcon,
+  InfinityIcon,
+} from "lucide-react"
 
 import { UTM_PARAMS } from "@/config/site"
 import { cn } from "@/lib/utils"
@@ -94,7 +99,19 @@ export function ProjectItem({
           </div>
 
           <div className="flex items-center gap-1">
-            {liveUrl && (
+            {liveUrl && project.linkLabel && (
+              <a
+                className="mr-1 inline-flex shrink-0 items-center gap-1 rounded-md border border-line bg-accent-muted px-2 py-1 text-xs font-medium whitespace-nowrap text-foreground transition-colors hover:bg-accent"
+                href={addQueryParams(liveUrl, UTM_PARAMS)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {project.linkLabel}
+                <ArrowUpRightIcon className="pointer-events-none size-3.5" />
+              </a>
+            )}
+
+            {liveUrl && !project.linkLabel && (
               <Tooltip>
                 <TooltipTrigger
                   render={
@@ -161,7 +178,7 @@ export function ProjectItem({
                   className="inline-flex items-center gap-1.5 text-muted-foreground link hover:text-foreground"
                 >
                   <ExternalLinkIcon className="size-3.5" />
-                  <span>Live</span>
+                  <span>{project.linkLabel ?? "Live"}</span>
                 </a>
               )}
               {repoUrl && (
