@@ -12,6 +12,8 @@ export type Award = {
    */
   grade: string
   icon?: React.ReactElement
+  /** Organizer logo image path; shown instead of `icon` when set. */
+  logo?: string
   /** Optional rich text description; Markdown and line breaks supported. */
   description?: string
   /** Optional URL to certificate, announcement, or reference material. */
