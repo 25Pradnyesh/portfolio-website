@@ -36,16 +36,15 @@ export function Hello() {
 
         <ul className="space-y-3 pt-1 text-sm/relaxed text-muted-foreground sm:text-[14px]/relaxed">
           <Bullet>
-            <Strong>Built VAMO</Strong>, an AI travel discovery app that turns
-            social media reels and captions into mapped places, using computer
-            vision, NLP and LLMs with a Google Maps route planner.
+            <Strong>Built VAMO solo</Strong>, an AI travel discovery app that
+            turns social media reels and captions into mapped places, using
+            computer vision, NLP and LLMs with a Google Maps route planner.
           </Bullet>
           <Bullet>
-            <Strong>Won Monad Blitz Pune</Strong> and shipped{" "}
-            <Strong>PACT</Strong> (AI buyer agents with on-chain escrow on
-            Hedera) at ETHGlobal Agentic Markets and the{" "}
-            <Strong>NONY.money</Strong> frontend at ETHGlobal Mumbai, each built
-            in a hackathon.
+            <Strong>Built PACT solo</Strong> (AI buyer agents with on-chain
+            escrow on Hedera) at ETHGlobal Agentic Markets. With teams, I{" "}
+            <Strong>won Monad Blitz Pune</Strong> and built the{" "}
+            <Strong>NONY.money</Strong> frontend at ETHGlobal Mumbai.
           </Bullet>
           <Bullet>
             Comfortable across the stack: product UI in{" "}

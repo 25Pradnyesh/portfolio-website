@@ -32,8 +32,8 @@ export const USER: User = {
   ],
   about: `**AI Product Engineer · Full-Stack Developer** building intelligent, user-centric products across **Machine Learning, AI, and modern web technologies**, with hands-on experience in **Python, Next.js, React, TypeScript, FastAPI, Node.js, and Supabase**.
 
-- **Built VAMO**, an AI travel discovery app that turns social media reels and captions into mapped places, using computer vision, NLP and LLMs with a Google Maps route planner.
-- **Won Monad Blitz Pune** and shipped **PACT** (AI buyer agents with on-chain escrow on Hedera) at ETHGlobal Agentic Markets and the **NONY.money** frontend at ETHGlobal Mumbai, each built in a hackathon.
+- **Built VAMO solo**, an AI travel discovery app that turns social media reels and captions into mapped places, using computer vision, NLP and LLMs with a Google Maps route planner.
+- **Built PACT solo** (AI buyer agents with on-chain escrow on Hedera) at ETHGlobal Agentic Markets. With teams, I **won Monad Blitz Pune** and built the **NONY.money** frontend at ETHGlobal Mumbai.
 - Comfortable across the stack: product UI in **React and Next.js**, APIs in **FastAPI and Node.js**, data in **PostgreSQL and Supabase**, and smart contracts in **Solidity**.
 - **Looking for** software engineering, AI engineering and full-stack internships or full-time roles, remote or on-site. B.E. graduating in 2027.`,
   avatar: "/images/profile.jpg",

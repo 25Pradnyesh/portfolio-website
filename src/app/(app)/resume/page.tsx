@@ -68,6 +68,7 @@ const SKILL_GROUPS: SkillGroup[] = [
 const RESUME_PROJECTS: ResumeProject[] = [
   {
     title: "VAMO — AI-Powered Travel Discovery & Location Intelligence",
+    subtitle: "Solo project",
     period: "07.2026 – Present",
     links: [
       { label: "Live", href: "https://vamo-xi.vercel.app" },
@@ -81,14 +82,14 @@ const RESUME_PROJECTS: ResumeProject[] = [
   },
   {
     title: "ETHGlobal Agentic Markets — PACT",
-    subtitle: "AI Agent Purchasing Coalitions · Hedera + ENS",
+    subtitle: "Solo project · AI Agent Purchasing Coalitions · Hedera + ENS",
     period: "12.2026",
     links: [
       { label: "Live", href: "https://pact-aiagents.vercel.app" },
       { label: "GitHub", href: "https://github.com/25Pradnyesh/PACT" },
     ],
     bullets: [
-      "Built PACT, where autonomous AI buyer agents form purchasing coalitions to buy API credits at a volume price, with a Solidity escrow on the Hedera EVM holding buyer deposits and underwriter collateral and enforcing success, breach, and expiry outcomes.",
+      "Built PACT solo, where autonomous AI buyer agents form purchasing coalitions to buy API credits at a volume price, with a Solidity escrow on the Hedera EVM holding buyer deposits and underwriter collateral and enforcing success, breach, and expiry outcomes.",
       "Built buyer, underwriter, treasury, and supplier agents that sign their own transactions, with an LLM advisor gated by deterministic rules and five treasury guardrails before swapping HBAR to USDC on SaucerSwap and paying via Hedera Token Service.",
       "Used ENS subnames on Sepolia for agent discovery, logged every decision to a Hedera Consensus Service evidence topic, and shipped a Next.js site where anyone can join a live group buy with their own wallet.",
     ],
@@ -96,7 +97,8 @@ const RESUME_PROJECTS: ResumeProject[] = [
   },
   {
     title: "ETHGlobal Mumbai — NONY.money",
-    subtitle: "Product Architecture · System Design · Frontend Engineering",
+    subtitle:
+      "Team project · Product Architecture · System Design · Frontend Engineering",
     period: "11.2026",
     links: [
       { label: "Live", href: "https://nony.money" },
@@ -114,7 +116,7 @@ const RESUME_PROJECTS: ResumeProject[] = [
   },
   {
     title: "Penguin Trace — Cryptographic File Verification Tool",
-    subtitle: "Monad Blitz Pune V3",
+    subtitle: "Team project · Monad Blitz Pune V3",
     period: "10.2026",
     links: [
       { label: "Live", href: "https://monad-v3-six.vercel.app" },
@@ -128,7 +130,8 @@ const RESUME_PROJECTS: ResumeProject[] = [
   },
   {
     title: "Penguin Protocol — Decentralized AI Investment Syndicate",
-    subtitle: "Winner, Monad Blitz Pune · Built in under 8 hours",
+    subtitle:
+      "Team project · Winner, Monad Blitz Pune · Built in under 8 hours",
     period: "07.2026",
     links: [
       { label: "GitHub", href: "https://github.com/Shrysxs/monad-blitz-pune" },
@@ -141,7 +144,7 @@ const RESUME_PROJECTS: ResumeProject[] = [
   },
   {
     title: "VertiFarm — AI + IoT Vertical Farming System",
-    subtitle: "Final Year Engineering Project",
+    subtitle: "Team project · Final Year Engineering Project",
     period: "2026",
     links: [
       { label: "GitHub", href: "https://github.com/25Pradnyesh/vertifarm-app" },
@@ -154,7 +157,8 @@ const RESUME_PROJECTS: ResumeProject[] = [
   },
   {
     title: "Reclaim — AI Digital Wellbeing Application",
-    subtitle: "WeMakeDevs FutureStack GenAI Hackathon · Built in 6 days",
+    subtitle:
+      "Team project · WeMakeDevs FutureStack GenAI Hackathon · Built in 6 days",
     period: "10.2025",
     links: [{ label: "GitHub", href: "https://github.com/Shrysxs/wemakedevs" }],
     bullets: [
@@ -165,7 +169,8 @@ const RESUME_PROJECTS: ResumeProject[] = [
   },
   {
     title: "VoiceAds — Customer Feedback to Ad Intelligence",
-    subtitle: "AIBoomi Startup Weekend Pune · Built in under 24 hours",
+    subtitle:
+      "Team project · AIBoomi Startup Weekend Pune · Built in under 24 hours",
     period: "02.2026",
     links: [{ label: "Live", href: "https://voiceads.vercel.app" }],
     bullets: [
@@ -175,6 +180,7 @@ const RESUME_PROJECTS: ResumeProject[] = [
   },
   {
     title: "Design Resource Vault — Curated UI & Design Systems Directory",
+    subtitle: "Team project",
     period: "08.2026",
     links: [
       { label: "Live", href: "https://design-resource-vault.vercel.app" },
@@ -347,10 +353,10 @@ export default function ResumePage() {
               integration, and system design contributions. Built multimodal AI
               extraction pipelines, wallet-connected Ethereum interfaces, and
               cryptographic file-verification tools, with rapid prototyping
-              demonstrated across hackathons including a win at Monad Blitz Pune
-              and frontend engineering at ETHGlobal Mumbai. Open to software
-              engineering, AI and full-stack internships and full-time roles
-              (graduating 2027).
+              demonstrated across hackathons including a team win at Monad Blitz
+              Pune and team frontend engineering at ETHGlobal Mumbai. Open to
+              software engineering, AI and full-stack internships and full-time
+              roles (graduating 2027).
             </p>
           </section>
 
@@ -535,28 +541,29 @@ export default function ResumePage() {
                     <strong className="font-semibold text-[#0f172a]">
                       ETHGlobal Agentic Markets:
                     </strong>{" "}
-                    PACT, AI buyer agents forming collateral-backed purchasing
-                    coalitions on Hedera and ENS (12.2026).
+                    PACT (solo), AI buyer agents forming collateral-backed
+                    purchasing coalitions on Hedera and ENS (12.2026).
                   </li>
                   <li>
                     <strong className="font-semibold text-[#0f172a]">
                       Monad Blitz Pune — Winner:
                     </strong>{" "}
-                    Penguin Protocol, built from concept to working prototype in
-                    under 8 hours (07.2026).
+                    Penguin Protocol (team), built from concept to working
+                    prototype in under 8 hours (07.2026).
                   </li>
                   <li>
                     <strong className="font-semibold text-[#0f172a]">
                       WeMakeDevs FutureStack GenAI Hackathon:
                     </strong>{" "}
-                    Reclaim, end-to-end prototype shipped in 6 days (10.2025).
+                    Reclaim (team), end-to-end prototype shipped in 6 days
+                    (10.2025).
                   </li>
                   <li>
                     <strong className="font-semibold text-[#0f172a]">
                       AIBoomi Startup Weekend Pune:
                     </strong>{" "}
-                    VoiceAds, functional prototype shipped in under 24 hours
-                    (02.2026).
+                    VoiceAds (team), functional prototype shipped in under 24
+                    hours (02.2026).
                   </li>
                 </ul>
               </div>

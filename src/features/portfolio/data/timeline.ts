@@ -11,6 +11,6 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
   {
     year: 2024,
     content:
-      "Building VAMO, Penguin Protocol, and participating in hackathons.",
+      "Building VAMO (solo), Penguin Protocol (team), and participating in hackathons.",
   },
 ]

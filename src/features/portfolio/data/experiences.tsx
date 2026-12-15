@@ -42,7 +42,7 @@ export const EXPERIENCES: Experience[] = [
         employmentType: "Projects & Research",
         icon: <BrainIcon />,
         description: `- Building intelligent systems using LLMs, computer vision, and NLP extraction pipelines.
-- Developing multimodal content extraction pipelines from social media reels and captions for VAMO.
+- Developing multimodal content extraction pipelines from social media reels and captions for VAMO (solo project).
 - Designing prompt engineering and autonomous agent workflows.`,
         skills: [
           "Generative AI",
