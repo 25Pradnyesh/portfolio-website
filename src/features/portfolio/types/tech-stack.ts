@@ -2,7 +2,10 @@ export type TechStack = {
   key: string
   title: string
   href: string
-  icon: React.ReactElement
+  /** Logo image path */
+  logo: string
+  /** Optional logo for dark mode */
+  logoDark?: string
   categories: string[]
   accentColor?: string
 }
