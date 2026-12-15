@@ -1,10 +1,9 @@
-import { RocketIcon } from "lucide-react"
-
 import type { Award } from "../types/awards"
 
 export const AWARDS: Award[] = [
   {
     id: "monad-blitz-pune",
+    logo: "/images/award-icons/monad.webp",
     prize: "Winner",
     title: "Monad Blitz Pune — Penguin Protocol",
     date: "2026-07",
@@ -14,47 +13,47 @@ export const AWARDS: Award[] = [
   },
   {
     id: "ethglobal-agentic-markets",
+    logo: "/images/award-icons/ethglobal.webp",
     prize: "Participant",
     title: "ETHGlobal Agentic Markets — PACT",
     date: "2026-12",
     grade: "AI buyer agents with on-chain escrow on Hedera",
-    icon: <RocketIcon />,
     referenceLink: "https://ethglobal.com/showcase/pact-d6xcd",
   },
   {
     id: "ethglobal-mumbai",
+    logo: "/images/award-icons/ethglobal.webp",
     prize: "Participant",
     title: "ETHGlobal Mumbai — NONY.money",
     date: "2026-11",
     grade: "TEE-based private transactions",
-    icon: <RocketIcon />,
     referenceLink: "https://ethglobal.com/showcase/nony-money-rmbfi",
   },
   {
     id: "monad-blitz-pune-v3",
+    logo: "/images/award-icons/monad.webp",
     prize: "Participant",
     title: "Monad Blitz Pune V3 — Penguin Trace",
     date: "2026-10",
     grade: "Signed file verification on Monad",
-    icon: <RocketIcon />,
     referenceLink: "https://github.com/Shrysxs/monad-v3",
   },
   {
     id: "aiboomi-startup-weekend",
+    logo: "/images/award-icons/aiboomi.webp",
     prize: "Participant",
     title: "AIBoomi Startup Weekend Pune — VoiceAds",
     date: "2026-02",
     grade: "LLM ad intelligence, built in under 24 hours",
-    icon: <RocketIcon />,
     referenceLink: "https://voiceads.vercel.app/",
   },
   {
     id: "wemakedevs-futurestack",
+    logo: "/images/award-icons/wemakedevs.webp",
     prize: "Participant",
     title: "WeMakeDevs FutureStack GenAI Hackathon — Reclaim",
     date: "2025-10",
     grade: "AI digital wellbeing app, built in 6 days",
-    icon: <RocketIcon />,
     referenceLink: "https://github.com/Shrysxs/wemakedevs",
   },
 ]

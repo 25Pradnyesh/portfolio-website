@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { format } from "date-fns"
 import { Crown, Paperclip } from "lucide-react"
 
@@ -31,7 +32,19 @@ export function AwardItem({
   return (
     <Collapsible className={className} disabled={!canExpand}>
       <CollapsibleTrigger className="flex w-full items-center text-left hover:bg-accent-muted">
-        <IconTile className="mx-4">{award.icon ?? <Crown />}</IconTile>
+        {award.logo ? (
+          <IconTile className="mx-3 size-8 overflow-hidden rounded-lg bg-transparent p-0">
+            <Image
+              src={award.logo}
+              alt=""
+              width={32}
+              height={32}
+              className="size-full object-cover"
+            />
+          </IconTile>
+        ) : (
+          <IconTile className="mx-4">{award.icon ?? <Crown />}</IconTile>
+        )}
 
         <div className="flex flex-1 items-center gap-2 border-l border-dashed border-line p-4 pr-2">
           <div className="flex-1">
