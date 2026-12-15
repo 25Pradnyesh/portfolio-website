@@ -12,6 +12,7 @@ export const PROJECTS: Project[] = [
   {
     id: "vamo",
     title: "VAMO — AI-Powered Travel Discovery & Location Intelligence",
+    team: "solo",
     period: {
       start: "06.2026",
       end: "12.2026",
@@ -33,7 +34,7 @@ export const PROJECTS: Project[] = [
       "Google Maps API",
       "REST APIs",
     ],
-    description: `**Independent Project · 06.2026—12.2026**
+    description: `**Solo Project · 06.2026—12.2026**
 
 VAMO is an AI-powered travel discovery and location intelligence system that extracts, resolves, and maps geographic information from social media content.
 
@@ -47,6 +48,7 @@ VAMO is an AI-powered travel discovery and location intelligence system that ext
   {
     id: "pact-ethglobal-agentic-markets",
     title: "PACT ETHGlobal Agentic Markets",
+    team: "solo",
     period: {
       start: "12.2026",
       end: "12.2026",
@@ -65,7 +67,7 @@ VAMO is an AI-powered travel discovery and location intelligence system that ext
       "Smart Contracts",
       "DeFi",
     ],
-    description: `**ETHGlobal Agentic Markets Hackathon · 12.2026**
+    description: `**Solo Project · ETHGlobal Agentic Markets Hackathon · 12.2026**
 
 **Buy together. Spend less. Guarantee execution.**
 
@@ -83,6 +85,7 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
   {
     id: "Nony.Money ethglobal-mumbai",
     title: "Nony.Money ETHGlobal Mumbai",
+    team: "team",
     period: {
       start: "05.11.2026",
       end: "07.11.2026",
@@ -100,7 +103,9 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
       "Cryptography",
     ],
 
-    description: `**Privacy-preserving transaction infrastructure powered by Trusted Execution Environments.**
+    description: `**Collaborative Project · ETHGlobal Mumbai · 11.2026**
+
+**Privacy-preserving transaction infrastructure powered by Trusted Execution Environments.**
 
  NONY enables private asset swaps and withdrawals without directly exposing the relationship between deposit and destination wallets on-chain. It uses a shared transaction pool and TEE-based confidential execution.
 
@@ -124,6 +129,7 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
   {
     id: "monad-blitz-pune-v3",
     title: "Monad Blitz Pune V3",
+    team: "team",
     period: {
       start: "10.2026",
       end: "10.2026",
@@ -131,7 +137,9 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
     link: "https://monad-v3-six.vercel.app",
     repository: "https://github.com/Shrysxs/monad-v3",
     skills: ["Monad Testnet", "Solidity", "Foundry", "SHA-256", "Ed25519"],
-    description: `Built Penguin Trace, a tool for verifying that a downloaded file matches its publisher's release. Files are hashed in the browser, manifests are Ed25519-signed, and publisher keys and releases are committed to a registry contract on Monad Testnet.`,
+    description: `**Collaborative Project · Monad Blitz Pune V3 · 10.2026**
+
+With my team, built Penguin Trace, a tool for verifying that a downloaded file matches its publisher's release. Files are hashed in the browser, manifests are Ed25519-signed, and publisher keys and releases are committed to a registry contract on Monad Testnet.`,
     logo: penguinTraceLogo,
     logoClassName: "object-cover",
     isExpanded: false,
@@ -139,6 +147,7 @@ Autonomous AI buyer agents form purchasing coalitions to buy market-data API cre
   {
     id: "penguin-protocol",
     title: "Penguin Protocol",
+    team: "team",
     period: {
       start: "07.2026",
       end: "07.2026",
@@ -173,6 +182,7 @@ Decentralized AI investment syndicate integrating AI-assisted decision workflows
   {
     id: "voiceads",
     title: "VoiceAds",
+    team: "team",
     period: {
       start: "02.2026",
       end: "02.2026",
@@ -207,6 +217,7 @@ LLM-powered MarTech platform that transforms authentic customer feedback into st
   {
     id: "design-resource-vault",
     title: "Design Resource Vault",
+    team: "team",
     period: {
       start: "08.2026",
       end: "08.2026",
@@ -225,7 +236,7 @@ LLM-powered MarTech platform that transforms authentic customer feedback into st
       "Responsive UI",
       "UX Engineering",
     ],
-    description: `**Independent Project · 08.2026**
+    description: `**Collaborative Project · 08.2026**
 
 Design intelligence platform for developers and designers, focused on structured discovery of production-ready design resources.
 
@@ -241,6 +252,7 @@ Design intelligence platform for developers and designers, focused on structured
   {
     id: "reclaim",
     title: "Reclaim",
+    team: "team",
     period: {
       start: "10.2025",
       end: "10.2025",

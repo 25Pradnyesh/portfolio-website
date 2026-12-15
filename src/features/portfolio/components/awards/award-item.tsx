@@ -18,6 +18,7 @@ import {
   TooltipTrigger,
 } from "@/components/base/ui/tooltip"
 import { Markdown } from "@/components/markdown"
+import { TeamBadge } from "@/features/portfolio/components/team-badge"
 import type { Award } from "@/features/portfolio/types/awards"
 
 export function AwardItem({
@@ -50,6 +51,7 @@ export function AwardItem({
           <div className="flex-1">
             <h3 className="mb-1 leading-snug font-medium text-balance">
               {award.title}
+              <TeamBadge team={award.team} />
             </h3>
 
             <dl className="flex flex-wrap items-center gap-x-2 text-sm text-muted-foreground">

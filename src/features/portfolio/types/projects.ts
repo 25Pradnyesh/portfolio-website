@@ -4,6 +4,8 @@ export type Project = {
   /** Stable unique identifier (used as list key/anchor). */
   id: string
   title: string
+  /** Built alone ("solo") or with collaborators ("team"). Shown as a badge. */
+  team: "solo" | "team"
   /**
    * Project period for display and sorting.
    * Use "MM.YYYY" format. Omit `end` for ongoing projects.

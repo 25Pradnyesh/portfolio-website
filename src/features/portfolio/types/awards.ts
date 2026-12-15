@@ -2,6 +2,8 @@ export type Award = {
   id: string
   prize: string
   title: string
+  /** Built alone ("solo") or with collaborators ("team"). */
+  team: "solo" | "team"
   /**
    * Award date used for sorting and display.
    * Format: "YYYY-MM" preferred (e.g., "2018-03"); "YYYY" is also accepted.

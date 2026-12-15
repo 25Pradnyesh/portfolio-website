@@ -29,6 +29,7 @@ import { GitHubIcon } from "@/components/icons"
 import { Markdown } from "@/components/markdown"
 
 import type { Project } from "../../types/projects"
+import { TeamBadge } from "../team-badge"
 
 export function ProjectItem({
   className,
@@ -76,6 +77,7 @@ export function ProjectItem({
           <div className="flex min-w-0 flex-1 flex-col gap-1 pr-2 sm:flex-row sm:items-baseline sm:justify-between">
             <h3 className="leading-snug font-medium text-balance">
               {project.title}
+              <TeamBadge team={project.team} />
             </h3>
 
             <dl className="shrink-0 font-mono text-xs text-muted-foreground sm:text-right">
