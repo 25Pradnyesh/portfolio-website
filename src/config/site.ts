@@ -5,7 +5,8 @@ import { SOCIAL } from "@/features/portfolio/data/social-links"
 import { USER } from "@/features/portfolio/data/user"
 
 export const SITE_INFO = {
-  name: USER.displayName,
+  // Full name so searches for "Pradnyesh Shejwal" match the title and site name.
+  name: `${USER.firstName} ${USER.lastName}`,
   url: process.env.NEXT_PUBLIC_APP_URL || "https://pradnyesh.vercel.app",
   ogImage: USER.ogImage,
   description: USER.bio,

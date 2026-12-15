@@ -17,8 +17,16 @@ export const JSON_LD_ID = {
 export const personJsonLd: Person = {
   "@type": "Person",
   "@id": JSON_LD_ID.person,
-  name: USER.displayName,
-  alternateName: [USER.username],
+  name: SITE_INFO.name,
+  givenName: USER.firstName,
+  familyName: USER.lastName,
+  alternateName: [USER.displayName, USER.username],
+  jobTitle: USER.jobTitle,
+  description: USER.bio,
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: "Savitribai Phule Pune University",
+  },
   identifier: USER.username,
   image: USER.avatar,
   url: SITE_INFO.url,
