@@ -2,12 +2,12 @@ import type { User } from "@/features/portfolio/types/user"
 
 export const USER: User = {
   firstName: "Pradnyesh",
-  lastName: "S.",
+  lastName: "Shejwal",
   displayName: "Pradnyesh S",
   username: "25Pradnyesh",
   gender: "male",
   pronouns: "he/him",
-  bio: "AI Product Engineer and Full-Stack Developer (B.E. 2027) open to internships and full-time roles. Builds AI agents, LLM apps and Web3 products with Next.js, TypeScript and Python.",
+  bio: "Pradnyesh Shejwal is an AI Product Engineer and Full-Stack Developer (B.E. 2027) open to internships and full-time roles. Builds AI agents, LLM apps and Web3 products with Next.js, TypeScript and Python.",
   flipSentences: [
     "AI Product Engineer · Full-Stack Developer",
     "AI Systems Builder",
@@ -51,6 +51,10 @@ export const USER: User = {
     "pradnyesh s",
     "25pradnyesh",
     "vamo",
+    "pradnyesh shejwal",
+    "pradnyesh",
+    "shejwal",
+    "25pradnyesh",
     "ai engineer",
     "ai product engineer",
     "full-stack developer",

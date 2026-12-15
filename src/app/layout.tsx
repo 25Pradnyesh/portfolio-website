@@ -43,17 +43,17 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_INFO.url),
   title: {
     template: `%s – ${SITE_INFO.name}`,
-    default: `${USER.displayName} – ${USER.jobTitle}`,
+    default: `${SITE_INFO.name} – ${USER.jobTitle}`,
   },
   description: SITE_INFO.description,
   keywords: SITE_INFO.keywords,
   authors: [
     {
-      name: USER.displayName,
+      name: SITE_INFO.name,
       url: SITE_INFO.url,
     },
   ],
-  creator: USER.displayName,
+  creator: SITE_INFO.name,
   openGraph: {
     siteName: SITE_INFO.name,
     url: "/",
