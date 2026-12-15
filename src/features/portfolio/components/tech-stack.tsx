@@ -1,6 +1,7 @@
 "use client"
 
 import * as React from "react"
+import Image from "next/image"
 
 import { TECH_STACK, type TechItem } from "../data/tech-stack"
 import { Panel, PanelHeader, PanelTitle } from "./panel"
@@ -62,21 +63,30 @@ export function TechStack() {
                 onMouseLeave={() => setActiveItem(null)}
                 onFocus={() => setActiveItem(item)}
                 onBlur={() => setActiveItem(null)}
-                className={`flex size-9.5 cursor-pointer items-center justify-center rounded transition-all duration-150 focus-visible:ring-1 focus-visible:ring-ring focus-visible:outline-none sm:size-10 md:size-10.5 ${
-                  isHovered ? "bg-muted/50" : "hover:bg-muted/50"
+                className={`group/tile flex size-9.5 cursor-pointer items-center justify-center rounded-xl border border-zinc-200/80 bg-linear-to-b from-white to-zinc-100/80 shadow-[0_1px_2px_rgba(0,0,0,0.05)] transition-all duration-150 focus-visible:ring-1 focus-visible:ring-ring focus-visible:outline-none sm:size-10 md:size-10.5 dark:border-white/10 dark:from-white/[0.09] dark:to-white/[0.03] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] ${
+                  isHovered
+                    ? "-translate-y-0.5 opacity-100"
+                    : activeItem
+                      ? "opacity-40"
+                      : "opacity-100"
                 }`}
               >
-                <div
-                  className={`flex size-6.5 items-center justify-center transition-all duration-150 sm:size-7 md:size-7.5 [&_span]:size-full [&_svg]:size-full [&_svg]:max-h-full [&_svg]:max-w-full ${
-                    isHovered
-                      ? "scale-110 opacity-100"
-                      : activeItem
-                        ? "opacity-40"
-                        : "opacity-80 hover:opacity-100"
-                  }`}
-                >
-                  {item.icon}
-                </div>
+                <Image
+                  src={item.logo}
+                  alt=""
+                  width={24}
+                  height={24}
+                  className={`size-5.5 object-contain sm:size-6 ${item.logoDark ? "dark:hidden" : ""}`}
+                />
+                {item.logoDark && (
+                  <Image
+                    src={item.logoDark}
+                    alt=""
+                    width={24}
+                    height={24}
+                    className="hidden size-5.5 object-contain sm:size-6 dark:block"
+                  />
+                )}
               </a>
             )
           })}
