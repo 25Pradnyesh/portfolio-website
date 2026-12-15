@@ -33,7 +33,7 @@ export function SiteFooterCad() {
               rel="noopener noreferrer"
               className="text-foreground link-underline"
             >
-              Pradnyesh Shejwal
+              Pradnyesh S
             </a>
             . Inspired by / forked from{" "}
             <a
