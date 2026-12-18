@@ -45,7 +45,7 @@ const SKILL_GROUPS: SkillGroup[] = [
     items: "FastAPI, Node.js, REST APIs, Inference APIs, Google Maps API, MQTT",
   },
   {
-    category: "AI, Machine Learning",
+    category: "AI · Machine Learning",
     items:
       "AI Agents, LLM Guardrails, Multimodal Pipelines, LLMs, Prompt Engineering, PyTorch, Computer Vision, NLP, Transfer Learning (MobileNetV3)",
   },
@@ -54,7 +54,7 @@ const SKILL_GROUPS: SkillGroup[] = [
     items: "PostgreSQL, Supabase, MongoDB",
   },
   {
-    category: "Web3, Blockchain",
+    category: "Web3 · Blockchain",
     items:
       "Ethereum, Solidity, Foundry, Hedera (EVM, HCS, HTS), ENS, Monad Testnet, Wallet Integration, SHA-256, Ed25519",
   },
@@ -273,7 +273,7 @@ export default function ResumePage() {
 
           <div className="mt-2 space-y-1 text-[8.3pt] text-[#525252] print:mt-1.5 print:space-y-0.5 print:text-[8.2pt]">
             <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5">
-              <span>Mumbai, Pune, India</span>
+              <span>Mumbai · Pune, India</span>
               <span aria-hidden className="text-neutral-300">
                 |
               </span>
