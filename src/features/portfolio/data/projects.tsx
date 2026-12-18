@@ -168,7 +168,7 @@ With my team, built Penguin Trace, a tool for verifying that a downloaded file m
     ],
     description: `**Collaborative Project · Monad Blitz Pune Hackathon · 07.2026**
 
-**🥇 Winner — Monad Blitz Pune**
+**Top 7 Finalist — Monad Blitz Pune**
 
 Decentralized AI investment syndicate integrating AI-assisted decision workflows with blockchain infrastructure.
 

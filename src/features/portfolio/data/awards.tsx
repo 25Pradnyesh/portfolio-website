@@ -4,12 +4,12 @@ export const AWARDS: Award[] = [
   {
     id: "monad-blitz-pune",
     logo: "/images/award-icons/monad.webp",
-    prize: "Winner",
+    prize: "Top 7 Finalist",
     title: "Monad Blitz Pune — Penguin Protocol",
     team: "team",
     date: "2026-07",
     grade: "Decentralized AI Investment Syndicate",
-    description: `Decentralized AI Investment Syndicate. Built and shipped Penguin Protocol, winning 1st Place at Monad Blitz Pune.`,
+    description: `Decentralized AI Investment Syndicate. Built and shipped Penguin Protocol as a team, finishing in the Top 7 at Monad Blitz Pune.`,
     referenceLink: "https://github.com/25Pradnyesh",
   },
   {
