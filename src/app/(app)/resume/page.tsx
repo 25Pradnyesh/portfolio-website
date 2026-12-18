@@ -3,10 +3,9 @@ import type { Metadata } from "next"
 import { ResumeActions } from "./resume-actions"
 
 export const metadata: Metadata = {
-  title:
-    "Resume — Pradnyesh Shejwal | AI Product Engineer · Full-Stack Developer",
+  title: "Resume — Pradnyesh Shejwal | AI Product Engineer",
   description:
-    "Resume of Pradnyesh Shejwal — AI Product Engineer and Full-Stack Developer (B.E. 2027) open to internships and full-time roles, based in Mumbai and Pune, India.",
+    "Resume of Pradnyesh Shejwal — AI Product Engineer (B.E. 2027) building AI agents, multimodal pipelines, and full-stack Web3 applications; open to internships and full-time roles, based in Mumbai and Pune, India.",
   alternates: {
     canonical: "/resume",
   },
@@ -43,12 +42,12 @@ const SKILL_GROUPS: SkillGroup[] = [
   },
   {
     category: "Backend & APIs",
-    items: "FastAPI, Node.js, REST APIs, Google Maps API, MQTT",
+    items: "FastAPI, Node.js, REST APIs, Inference APIs, Google Maps API, MQTT",
   },
   {
     category: "AI / Machine Learning",
     items:
-      "PyTorch, Computer Vision, NLP, LLMs, Multimodal Pipelines, Prompt Engineering, Transfer Learning (MobileNetV3), AI Agents",
+      "AI Agents, LLM Guardrails, Multimodal Pipelines, LLMs, Prompt Engineering, PyTorch, Computer Vision, NLP, Transfer Learning (MobileNetV3)",
   },
   {
     category: "Databases",
@@ -57,7 +56,7 @@ const SKILL_GROUPS: SkillGroup[] = [
   {
     category: "Web3 / Blockchain",
     items:
-      "Ethereum, Solidity, Foundry, Wallet Integration, Smart Contract Integration, Monad Testnet, SHA-256, Ed25519",
+      "Ethereum, Solidity, Foundry, Hedera (EVM, HCS, HTS), ENS, Monad Testnet, Wallet Integration, SHA-256, Ed25519",
   },
   {
     category: "Developer Tools",
@@ -66,20 +65,6 @@ const SKILL_GROUPS: SkillGroup[] = [
 ]
 
 const RESUME_PROJECTS: ResumeProject[] = [
-  {
-    title: "VAMO — AI-Powered Travel Discovery & Location Intelligence",
-    subtitle: "Solo project",
-    period: "07.2026 – Present",
-    links: [
-      { label: "Live", href: "https://vamo-xi.vercel.app" },
-      { label: "GitHub", href: "https://github.com/25Pradnyesh/Travel-AI-" },
-    ],
-    bullets: [
-      "Developed a multimodal extraction pipeline combining computer vision, NLP, and LLMs to identify destinations, landmarks, and geographic context from social media reels and captions.",
-      "Built location resolution, verification, and structured transformation workflows, integrating Google Maps APIs for location clustering and interactive route generation.",
-    ],
-    tech: "Next.js, TypeScript, Python, FastAPI, Computer Vision, NLP, LLMs, Google Maps API, REST APIs",
-  },
   {
     title: "ETHGlobal Agentic Markets — PACT",
     subtitle: "Solo project · AI Agent Purchasing Coalitions · Hedera + ENS",
@@ -94,6 +79,20 @@ const RESUME_PROJECTS: ResumeProject[] = [
       "Used ENS subnames on Sepolia for agent discovery, logged every decision to a Hedera Consensus Service evidence topic, and shipped a Next.js site where anyone can join a live group buy with their own wallet.",
     ],
     tech: "Solidity, Hedera EVM, HCS, HTS, ENS, SaucerSwap, Next.js, TypeScript, AI Agents, LLMs",
+  },
+  {
+    title: "VAMO — AI-Powered Travel Discovery & Location Intelligence",
+    subtitle: "Solo project",
+    period: "07.2026 – Present",
+    links: [
+      { label: "Live", href: "https://vamo-xi.vercel.app" },
+      { label: "GitHub", href: "https://github.com/25Pradnyesh/Travel-AI-" },
+    ],
+    bullets: [
+      "Developed a multimodal extraction pipeline combining computer vision, NLP, and LLMs to identify destinations, landmarks, and geographic context from social media reels and captions.",
+      "Built location resolution, verification, and structured transformation workflows, integrating Google Maps APIs for location clustering and interactive route generation.",
+    ],
+    tech: "Next.js, TypeScript, Python, FastAPI, Computer Vision, NLP, LLMs, Google Maps API, REST APIs",
   },
   {
     title: "ETHGlobal Mumbai — NONY.money",
@@ -131,14 +130,15 @@ const RESUME_PROJECTS: ResumeProject[] = [
   {
     title: "Penguin Protocol — Decentralized AI Investment Syndicate",
     subtitle:
-      "Team project · Winner, Monad Blitz Pune · Built in under 8 hours",
+      "Team project · Top 7 Finalist, Monad Blitz Pune · Built in under 8 hours",
     period: "07.2026",
     links: [
+      { label: "Live", href: "https://monad-blitz-pune-pi.vercel.app" },
       { label: "GitHub", href: "https://github.com/Shrysxs/monad-blitz-pune" },
     ],
     bullets: [
-      "Won Monad Blitz Pune by building the frontend architecture and core product logic for a decentralized AI investment syndicate from concept to working prototype in under 8 hours.",
-      "Implemented interactive React and Next.js workflows connecting wallet interactions, AI-assisted investment intelligence views, confidence voting, and on-chain coordination logic.",
+      "Reached the Top 7 at Monad Blitz Pune as part of the team, building the frontend architecture and core product logic for a decentralized AI investment syndicate from concept to working prototype in under 8 hours.",
+      "Implemented a five-agent syndicate (value, momentum, macro, on-chain, and risk personas) whose views feed confidence-weighted voting, with React and Next.js workflows connecting wallet interactions and on-chain recording of the consensus on Monad Testnet.",
     ],
     tech: "Next.js, React, TypeScript, Wallet Integration, Smart Contract Integration, LLMs, REST APIs",
   },
@@ -156,6 +156,17 @@ const RESUME_PROJECTS: ResumeProject[] = [
     tech: "Python, FastAPI, PyTorch, MobileNetV3, React Native (Expo), MQTT, PostgreSQL, Supabase, STM32, ESP32-CAM",
   },
   {
+    title: "VoiceAds — Customer Feedback to Ad Intelligence",
+    subtitle:
+      "Team project · AIBoomi Startup Weekend Pune · Built in under 24 hours",
+    period: "02.2026",
+    links: [{ label: "Live", href: "https://voiceads.vercel.app" }],
+    bullets: [
+      "Designed and shipped an LLM-powered prototype in under 24 hours that runs semantic analysis over unstructured customer reviews to extract sentiment, recurring pain points, and themes into structured ad creative.",
+    ],
+    tech: "Next.js, React, TypeScript, LLMs, NLP, Prompt Engineering, REST APIs",
+  },
+  {
     title: "Reclaim — AI Digital Wellbeing Application",
     subtitle:
       "Team project · WeMakeDevs FutureStack GenAI Hackathon · Built in 6 days",
@@ -166,17 +177,6 @@ const RESUME_PROJECTS: ResumeProject[] = [
       "Integrated Llama inference via the Cerebras API with a Next.js, TypeScript, and Supabase/PostgreSQL application layer for structured prompt orchestration and user telemetry storage.",
     ],
     tech: "Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Cerebras API, Llama",
-  },
-  {
-    title: "VoiceAds — Customer Feedback to Ad Intelligence",
-    subtitle:
-      "Team project · AIBoomi Startup Weekend Pune · Built in under 24 hours",
-    period: "02.2026",
-    links: [{ label: "Live", href: "https://voiceads.vercel.app" }],
-    bullets: [
-      "Designed and shipped an LLM-powered prototype in under 24 hours that runs semantic analysis over unstructured customer reviews to extract sentiment, recurring pain points, and themes into structured ad creative.",
-    ],
-    tech: "Next.js, React, TypeScript, LLMs, NLP, Prompt Engineering, REST APIs",
   },
   {
     title: "Design Resource Vault — Curated UI & Design Systems Directory",
@@ -268,7 +268,7 @@ export default function ResumePage() {
             PRADNYESH SHEJWAL
           </h1>
           <p className="mt-1 text-[10pt] font-semibold tracking-[0.01em] text-[#13315b] sm:text-[10.5pt] print:mt-0.5 print:text-[10pt]">
-            AI Product Engineer | Full-Stack · AI · Web3
+            AI Product Engineer | AI Agents, Full Stack &amp; Web3
           </p>
 
           <div className="mt-2 space-y-1 text-[8.3pt] text-[#525252] print:mt-1.5 print:space-y-0.5 print:text-[8.2pt]">
@@ -346,17 +346,16 @@ export default function ResumePage() {
           <section className="print-break-inside-avoid">
             <SectionHeading title="PROFESSIONAL SUMMARY" />
             <p className="text-[#1f1f1f]">
-              AI product engineer building end-to-end web applications across
-              frontend engineering, applied AI, and Web3. Works primarily with
-              React, Next.js, TypeScript, and Python to take ideas from concept
-              to working software through modular UI architecture, API
-              integration, and system design contributions. Built multimodal AI
-              extraction pipelines, wallet-connected Ethereum interfaces, and
-              cryptographic file-verification tools, with rapid prototyping
-              demonstrated across hackathons including a team win at Monad Blitz
-              Pune and team frontend engineering at ETHGlobal Mumbai. Open to
-              software engineering, AI and full-stack internships and full-time
-              roles (graduating 2027).
+              AI product engineer building AI agent workflows with deterministic
+              execution gates, multimodal pipelines, and full-stack Web3
+              applications. Uses Python and FastAPI for inference, TypeScript
+              and Next.js for orchestration and clients, and Solidity for escrow
+              and on-chain records. Shipped agent purchasing coalitions with
+              treasury guardrails on Hedera solo (ETHGlobal Agentic Markets), a
+              solo multimodal reel-to-location pipeline, team product work on
+              confidential transactions at ETHGlobal Mumbai, and a team Top 7
+              finish at Monad Blitz Pune. Open to software engineering, AI and
+              full-stack internships and full-time roles (graduating 2027).
             </p>
           </section>
 
@@ -458,9 +457,10 @@ export default function ResumePage() {
                   into coherent user-facing products.
                 </li>
                 <li>
-                  Develop multimodal AI pipelines and application-level ML
-                  integrations combining computer vision, NLP, LLMs, and PyTorch
-                  inference behind FastAPI endpoints.
+                  Develop AI agent workflows with LLM guardrails and
+                  deterministic execution gates, plus multimodal pipelines
+                  combining computer vision, NLP, LLMs, and PyTorch inference
+                  behind FastAPI endpoints.
                 </li>
                 <li>
                   Contribute to product architecture, transaction-flow design,
@@ -546,7 +546,7 @@ export default function ResumePage() {
                   </li>
                   <li>
                     <strong className="font-semibold text-[#0f172a]">
-                      Monad Blitz Pune — Winner:
+                      Monad Blitz Pune — Top 7 Finalist:
                     </strong>{" "}
                     Penguin Protocol (team), built from concept to working
                     prototype in under 8 hours (07.2026).
