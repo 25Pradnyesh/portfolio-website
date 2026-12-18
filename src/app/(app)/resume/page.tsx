@@ -45,7 +45,7 @@ const SKILL_GROUPS: SkillGroup[] = [
     items: "FastAPI, Node.js, REST APIs, Inference APIs, Google Maps API, MQTT",
   },
   {
-    category: "AI / Machine Learning",
+    category: "AI, Machine Learning",
     items:
       "AI Agents, LLM Guardrails, Multimodal Pipelines, LLMs, Prompt Engineering, PyTorch, Computer Vision, NLP, Transfer Learning (MobileNetV3)",
   },
@@ -54,7 +54,7 @@ const SKILL_GROUPS: SkillGroup[] = [
     items: "PostgreSQL, Supabase, MongoDB",
   },
   {
-    category: "Web3 / Blockchain",
+    category: "Web3, Blockchain",
     items:
       "Ethereum, Solidity, Foundry, Hedera (EVM, HCS, HTS), ENS, Monad Testnet, Wallet Integration, SHA-256, Ed25519",
   },
@@ -273,7 +273,7 @@ export default function ResumePage() {
 
           <div className="mt-2 space-y-1 text-[8.3pt] text-[#525252] print:mt-1.5 print:space-y-0.5 print:text-[8.2pt]">
             <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5">
-              <span>Mumbai / Pune, India</span>
+              <span>Mumbai, Pune, India</span>
               <span aria-hidden className="text-neutral-300">
                 |
               </span>
@@ -351,11 +351,13 @@ export default function ResumePage() {
               applications. Uses Python and FastAPI for inference, TypeScript
               and Next.js for orchestration and clients, and Solidity for escrow
               and on-chain records. Shipped agent purchasing coalitions with
-              treasury guardrails on Hedera solo (ETHGlobal Agentic Markets), a
-              solo multimodal reel-to-location pipeline, team product work on
-              confidential transactions at ETHGlobal Mumbai, and a team Top 7
-              finish at Monad Blitz Pune. Open to software engineering, AI and
-              full-stack internships and full-time roles (graduating 2027).
+              treasury guardrails on Hedera solo (PACT, ETHGlobal Agentic
+              Markets), a solo multimodal reel-to-location pipeline (VAMO), team
+              product work on confidential transactions (NONY.money, ETHGlobal
+              Mumbai), browser-side cryptographic file verification (Penguin
+              Trace), and a team Top 7 finish (Penguin Protocol, Monad Blitz
+              Pune). Open to software engineering, AI and full-stack internships
+              and full-time roles (graduating 2027).
             </p>
           </section>
 
