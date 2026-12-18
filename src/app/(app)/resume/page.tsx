@@ -85,7 +85,7 @@ const RESUME_PROJECTS: ResumeProject[] = [
     subtitle: "Solo project",
     period: "07.2026 – Present",
     links: [
-      { label: "Live", href: "https://vamo-xi.vercel.app" },
+      { label: "Waitlist", href: "https://vamo-xi.vercel.app" },
       { label: "GitHub", href: "https://github.com/25Pradnyesh/Travel-AI-" },
     ],
     bullets: [
