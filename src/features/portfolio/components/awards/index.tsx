@@ -12,9 +12,10 @@ import { AWARDS } from "@/features/portfolio/data/awards"
 
 import { AwardItem } from "./award-item"
 
-// Wins first, then newest first.
+// Placed finishes first, then newest first.
 const SORTED_AWARDS = [...AWARDS].sort((a, b) => {
-  const winDiff = Number(b.prize === "Winner") - Number(a.prize === "Winner")
+  const winDiff =
+    Number(b.prize !== "Participant") - Number(a.prize !== "Participant")
   return winDiff || compareDesc(new Date(a.date), new Date(b.date))
 })
 

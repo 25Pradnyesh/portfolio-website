@@ -43,7 +43,7 @@ export function Hello() {
           <Bullet>
             <Strong>Built PACT solo</Strong> (AI buyer agents with on-chain
             escrow on Hedera) at ETHGlobal Agentic Markets. With teams, I{" "}
-            <Strong>won Monad Blitz Pune</Strong> and built the{" "}
+            <Strong>made the Top 7 at Monad Blitz Pune</Strong> and built the{" "}
             <Strong>NONY.money</Strong> frontend at ETHGlobal Mumbai.
           </Bullet>
           <Bullet>
