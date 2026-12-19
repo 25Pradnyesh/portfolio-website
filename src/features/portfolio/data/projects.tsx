@@ -18,7 +18,7 @@ export const PROJECTS: Project[] = [
       end: "12.2026",
     },
     link: "https://vamo-xi.vercel.app/",
-    linkLabel: "Try demo",
+    linkLabel: "Join waitlist",
     repository: "https://github.com/25Pradnyesh/Travel-AI-",
     skills: [
       "Python",
