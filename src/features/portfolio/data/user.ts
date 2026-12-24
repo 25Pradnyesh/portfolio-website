@@ -43,7 +43,7 @@ export const USER: User = {
     darkOff: "/images/profile.jpg",
     darkOn: "/images/profile.jpg",
   },
-  ogImage: "/images/profile.jpg",
+  ogImage: "/og.jpg",
   namePronunciationUrl: "",
   timeZone: "Asia/Kolkata",
   keywords: [

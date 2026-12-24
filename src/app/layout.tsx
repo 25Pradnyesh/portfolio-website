@@ -39,6 +39,10 @@ const darkModeScript = String.raw`
   } catch (_) {}
 `
 
+// Short enough to survive the two-line cutoff in WhatsApp and similar previews.
+const SHARE_DESCRIPTION =
+  "Builds AI agents, LLM apps and Web3 products. Open to internships and full-time roles."
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_INFO.url),
   title: {
@@ -56,6 +60,7 @@ export const metadata: Metadata = {
   creator: SITE_INFO.name,
   openGraph: {
     siteName: SITE_INFO.name,
+    description: SHARE_DESCRIPTION,
     url: "/",
     type: "profile",
     locale: "en_US",
@@ -68,12 +73,13 @@ export const metadata: Metadata = {
         url: SITE_INFO.ogImage,
         width: 1200,
         height: 630,
-        alt: SITE_INFO.name,
+        alt: `${SITE_INFO.name}, ${USER.jobTitle}. ${USER.openTo}.`,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
+    description: SHARE_DESCRIPTION,
     site: X_HANDLE,
     creator: X_HANDLE,
     images: [SITE_INFO.ogImage],
