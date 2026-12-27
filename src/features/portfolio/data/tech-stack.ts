@@ -10,7 +10,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "python",
     title: "Python",
-    accentColor: "#3776AB",
     href: "https://www.python.org",
     logo: logo("python"),
     categories: ["Languages"],
@@ -18,7 +17,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "javascript",
     title: "JavaScript",
-    accentColor: "#F7DF1E",
     href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
     logo: logo("javascript"),
     categories: ["Languages"],
@@ -26,7 +24,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "typescript",
     title: "TypeScript",
-    accentColor: "#3178C6",
     href: "https://www.typescriptlang.org",
     logo: logo("typescript"),
     categories: ["Languages"],
@@ -34,7 +31,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "cpp",
     title: "C++",
-    accentColor: "#00599C",
     href: "https://isocpp.org",
     logo: logo("cpp"),
     categories: ["Languages"],
@@ -42,7 +38,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "java",
     title: "Java",
-    accentColor: "#EA2D2E",
     href: "https://www.java.com",
     logo: logo("java"),
     categories: ["Languages"],
@@ -50,7 +45,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "solidity",
     title: "Solidity",
-    accentColor: "#363636",
     href: "https://soliditylang.org",
     logo: logo("solidity"),
     logoDark: logo("solidity-dark"),
@@ -59,7 +53,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "react",
     title: "React",
-    accentColor: "#61DAFB",
     href: "https://react.dev",
     logo: logo("react"),
     logoDark: logo("react-dark"),
@@ -68,15 +61,14 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "nextjs",
     title: "Next.js",
-    accentColor: "#FFFFFF",
     href: "https://nextjs.org",
     logo: logo("nextjs"),
+    logoDark: logo("nextjs-dark"),
     categories: ["Frontend"],
   },
   {
     key: "tailwindcss",
     title: "Tailwind CSS",
-    accentColor: "#06B6D4",
     href: "https://tailwindcss.com",
     logo: logo("tailwindcss"),
     categories: ["Frontend"],
@@ -84,7 +76,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "nodejs",
     title: "Node.js",
-    accentColor: "#5FA04E",
     href: "https://nodejs.org",
     logo: logo("nodejs"),
     categories: ["Backend & Database"],
@@ -92,7 +83,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "fastapi",
     title: "FastAPI",
-    accentColor: "#059669",
     href: "https://fastapi.tiangolo.com",
     logo: logo("fastapi"),
     categories: ["Backend & Database"],
@@ -100,7 +90,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "mysql",
     title: "MySQL",
-    accentColor: "#00618A",
     href: "https://www.mysql.com",
     logo: logo("mysql"),
     logoDark: logo("mysql-dark"),
@@ -109,7 +98,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "supabase",
     title: "Supabase",
-    accentColor: "#3ECF8E",
     href: "https://supabase.com",
     logo: logo("supabase"),
     categories: ["Backend & Database"],
@@ -117,7 +105,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "git",
     title: "Git",
-    accentColor: "#F05032",
     href: "https://git-scm.com",
     logo: logo("git"),
     categories: ["Infrastructure & Tools"],
@@ -125,7 +112,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "github",
     title: "GitHub",
-    accentColor: "#FFFFFF",
     href: "https://github.com",
     logo: logo("github"),
     logoDark: logo("github-dark"),
@@ -134,7 +120,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "vscode",
     title: "VS Code",
-    accentColor: "#007ACC",
     href: "https://code.visualstudio.com",
     logo: logo("vscode"),
     categories: ["Infrastructure & Tools"],
@@ -142,7 +127,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "docker",
     title: "Docker",
-    accentColor: "#2496ED",
     href: "https://www.docker.com",
     logo: logo("docker"),
     categories: ["Infrastructure & Tools"],
@@ -150,7 +134,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "figma",
     title: "Figma",
-    accentColor: "#F24E1E",
     href: "https://www.figma.com",
     logo: logo("figma"),
     categories: ["Analytics & Design"],
@@ -158,7 +141,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "openai",
     title: "OpenAI",
-    accentColor: "#10A37F",
     href: "https://openai.com",
     logo: logo("openai"),
     logoDark: logo("openai-dark"),
@@ -167,7 +149,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "claude",
     title: "Claude",
-    accentColor: "#D97757",
     href: "https://claude.ai",
     logo: logo("claude"),
     categories: ["AI / ML"],
@@ -175,7 +156,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "gemini",
     title: "Gemini",
-    accentColor: "#4E88FF",
     href: "https://gemini.google.com",
     logo: logo("gemini"),
     categories: ["AI / ML"],
@@ -183,7 +163,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "huggingface",
     title: "Hugging Face",
-    accentColor: "#FFD21E",
     href: "https://huggingface.co",
     logo: logo("huggingface"),
     categories: ["AI / ML"],
@@ -191,7 +170,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "grok",
     title: "Grok",
-    accentColor: "#FFFFFF",
     href: "https://x.ai",
     logo: logo("grok"),
     logoDark: logo("grok-dark"),
@@ -200,7 +178,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "nvidia",
     title: "NVIDIA",
-    accentColor: "#76B900",
     href: "https://www.nvidia.com",
     logo: logo("nvidia"),
     logoDark: logo("nvidia-dark"),
@@ -209,7 +186,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "cursor",
     title: "Cursor",
-    accentColor: "#FFFFFF",
     href: "https://cursor.com",
     logo: logo("cursor"),
     logoDark: logo("cursor-dark"),
@@ -218,7 +194,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "framer-motion",
     title: "Framer Motion",
-    accentColor: "#FF0055",
     href: "https://motion.dev",
     logo: logo("framer-motion"),
     logoDark: logo("framer-motion-dark"),
@@ -227,7 +202,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "radixui",
     title: "Radix UI",
-    accentColor: "#FFFFFF",
     href: "https://www.radix-ui.com",
     logo: logo("radixui"),
     logoDark: logo("radixui-dark"),
@@ -236,7 +210,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "base-ui",
     title: "Base UI",
-    accentColor: "#007FFF",
     href: "https://base-ui.com",
     logo: logo("base-ui"),
     logoDark: logo("base-ui-dark"),
@@ -245,7 +218,6 @@ export const TECH_STACK: TechStack[] = [
   {
     key: "shadcn-ui",
     title: "shadcn/ui",
-    accentColor: "#FFFFFF",
     href: "https://ui.shadcn.com",
     logo: logo("shadcn-ui"),
     logoDark: logo("shadcn-ui-dark"),

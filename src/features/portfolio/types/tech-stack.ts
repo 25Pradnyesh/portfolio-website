@@ -7,7 +7,6 @@ export type TechStack = {
   /** Optional logo for dark mode */
   logoDark?: string
   categories: string[]
-  accentColor?: string
 }
 
 export type TechItem = TechStack
