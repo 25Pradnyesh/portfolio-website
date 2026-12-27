@@ -45,7 +45,7 @@ export default function HomePage() {
           <SectionDivider />
 
           <Hello />
-          <SectionDivider />
+          <div className="h-2 border-x border-line" aria-hidden />
 
           <GitHubContributions />
           <SectionDivider />

@@ -35,15 +35,15 @@ export function GitHubContributionGraph({
   return (
     <figure>
       <ContributionGraph
-        className="mx-auto gap-3 py-3.5 sm:gap-3.5 sm:py-4"
+        className="mx-auto py-2 [&_[data-level='1']]:fill-[#9be9a8] dark:[&_[data-level='1']]:fill-[#0e4429] [&_[data-level='2']]:fill-[#40c463] dark:[&_[data-level='2']]:fill-[#006d32] [&_[data-level='3']]:fill-[#30a14e] dark:[&_[data-level='3']]:fill-[#26a641] [&_[data-level='4']]:fill-[#216e39] dark:[&_[data-level='4']]:fill-[#39d353]"
         data={data}
-        blockSize={12}
-        blockMargin={2}
+        blockSize={11}
+        blockMargin={3}
         blockRadius={0}
         aria-label="GitHub Contributions Graph"
       >
         <ContributionGraphCalendar
-          className="px-4 **:data-[slot=month-labels]:text-muted-foreground sm:px-5"
+          className="px-2 [--scroll-fade-mask:none]! [direction:rtl] [&>svg]:[direction:ltr]"
           title="GitHub Contributions"
           aria-hidden
         >
@@ -62,34 +62,28 @@ export function GitHubContributionGraph({
               />
               <TooltipContent className="font-sans">
                 <p>
-                  {activity.count} contribution{activity.count > 1 ? "s" : null}{" "}
-                  on {format(parseISO(activity.date), "d MMM yyyy")}
+                  {activity.count} contribution
+                  {activity.count !== 1 ? "s" : null} on{" "}
+                  {format(parseISO(activity.date), "d MMM yyyy")}
                 </p>
               </TooltipContent>
             </Tooltip>
           )}
         </ContributionGraphCalendar>
 
-        <ContributionGraphFooter className="px-4 text-xs sm:px-5 sm:text-sm">
+        <ContributionGraphFooter className="px-2 text-sm text-muted-foreground">
           <ContributionGraphTotalCount>
             {({ totalCount }) => (
-              <figcaption className="text-pretty tabular-nums">
-                <span className="mr-2 tracking-wide text-muted-foreground/80">
-                  Fig. 2.
-                </span>
-                {formatNumber(totalCount)} contributions,{" "}
-                {format(parseISO(data[0].date), "dd.MM.yyyy")} –{" "}
-                {format(parseISO(data[data.length - 1].date), "dd.MM.yyyy")}.
-                Source:{" "}
+              <figcaption className="tabular-nums max-[440px]:basis-full">
+                {formatNumber(totalCount)} contributions in the last year ·{" "}
                 <a
                   href={SOCIAL.github.href}
-                  className="link-underline"
+                  className="text-foreground link-underline"
                   target="_blank"
                   rel="noopener"
                 >
                   GitHub
                 </a>
-                .
               </figcaption>
             )}
           </ContributionGraphTotalCount>
@@ -103,7 +97,7 @@ export function GitHubContributionGraph({
 
 export function GitHubContributionFallback() {
   return (
-    <div className="flex h-45 w-full items-center justify-center">
+    <div className="flex h-[161px] w-full items-center justify-center max-[440px]:h-[185px]">
       <LoaderIcon className="animate-spin text-muted-foreground" />
     </div>
   )
