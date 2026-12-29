@@ -47,7 +47,7 @@ const SKILL_GROUPS: SkillGroup[] = [
   {
     category: "AI · Machine Learning",
     items:
-      "AI Agents, LLM Guardrails, Multimodal Pipelines, LLMs, Prompt Engineering, PyTorch, Computer Vision, NLP, Transfer Learning (MobileNetV3)",
+      "AI Agents, LangGraph, RAG (Qdrant, BM25), MCP, LLM Evals, LLM Guardrails, Multimodal Pipelines, LLMs, Prompt Engineering, PyTorch, QLoRA Fine-tuning, Computer Vision, NLP, Transfer Learning (MobileNetV3)",
   },
   {
     category: "Databases",
@@ -56,15 +56,34 @@ const SKILL_GROUPS: SkillGroup[] = [
   {
     category: "Web3 · Blockchain",
     items:
-      "Ethereum, Solidity, Foundry, Hedera (EVM, HCS, HTS), ENS, Monad Testnet, Wallet Integration, SHA-256, Ed25519",
+      "Ethereum, Solidity, Foundry, Slither, Hedera (EVM, HCS, HTS), ENS, Monad Testnet, Wallet Integration, SHA-256, Ed25519",
   },
   {
     category: "Developer Tools",
-    items: "Git, GitHub, Docker, Vercel",
+    items: "Git, GitHub, GitHub Actions, Docker, Vercel",
   },
 ]
 
 const RESUME_PROJECTS: ResumeProject[] = [
+  {
+    title: "Cassandra — Multi-Agent Smart Contract Auditor",
+    subtitle: "Solo project · Open source (MIT) · v1.0.0 on GitHub Marketplace",
+    period: "12.2026",
+    links: [
+      { label: "Live", href: "https://cassandra-audit.vercel.app" },
+      { label: "GitHub", href: "https://github.com/25Pradnyesh/Cassandra" },
+      {
+        label: "Marketplace",
+        href: "https://github.com/marketplace/actions/cassandra-smart-contract-audit",
+      },
+    ],
+    bullets: [
+      "Built an open-source Solidity auditor on a LangGraph state machine: Slither static analysis, a planner, six specialist agents running in parallel over 11 bug classes, and a judge that tries to refute every finding, with per-node retries and error routes that report failed agents as coverage gaps.",
+      'Designed a proof-of-check protocol in which agents must quote source lines that deterministic code verifies, cutting false "checked" claims from 27 to 6 of 44 in an ablation; reported 28 of 35 auditor-confirmed high-severity bugs on real EVMbench contracts (95% CI 64–90%).',
+      "Built hybrid RAG over past audits (BGE embeddings in Qdrant, BM25, reciprocal rank fusion; MRR 0.52 to 0.59 over either method alone), an MCP server for Slither and Foundry, and a GitHub Action with SARIF output for code scanning.",
+    ],
+    tech: "Python, LangGraph, Qdrant, BM25, MCP, Slither, Foundry, SARIF, GitHub Actions, React, TypeScript",
+  },
   {
     title: "ETHGlobal Agentic Markets — PACT",
     subtitle: "Solo project · AI Agent Purchasing Coalitions · Hedera + ENS",
@@ -350,14 +369,16 @@ export default function ResumePage() {
               execution gates, multimodal pipelines, and full-stack Web3
               applications. Uses Python and FastAPI for inference, TypeScript
               and Next.js for orchestration and clients, and Solidity for escrow
-              and on-chain records. Shipped agent purchasing coalitions with
-              treasury guardrails on Hedera solo (PACT, ETHGlobal Agentic
-              Markets), a solo multimodal reel-to-location pipeline (VAMO), team
-              product work on confidential transactions (NONY.money, ETHGlobal
-              Mumbai), browser-side cryptographic file verification (Penguin
-              Trace), and a team Top 7 finish (Penguin Protocol, Monad Blitz
-              Pune). Open to software engineering, AI and full-stack internships
-              and full-time roles (graduating 2027).
+              and on-chain records. Shipped a six-agent smart contract auditor
+              that must quote the code it checked (Cassandra, solo), agent
+              purchasing coalitions with treasury guardrails on Hedera solo
+              (PACT, ETHGlobal Agentic Markets), a solo multimodal
+              reel-to-location pipeline (VAMO), team product work on
+              confidential transactions (NONY.money, ETHGlobal Mumbai),
+              browser-side cryptographic file verification (Penguin Trace), and
+              a team Top 7 finish (Penguin Protocol, Monad Blitz Pune). Open to
+              software engineering, AI and full-stack internships and full-time
+              roles (graduating 2027).
             </p>
           </section>
 
