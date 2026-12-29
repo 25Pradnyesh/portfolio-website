@@ -1,3 +1,4 @@
+import cassandraLogo from "../../../../assets/cassandra Logo.svg"
 import drvLogo from "../../../../assets/design-resource-vault Logo.svg"
 import nonyLogo from "../../../../assets/nonymoney Logo.png"
 import pactLogo from "../../../../assets/pact Logo.svg"
@@ -43,6 +44,48 @@ VAMO is an AI-powered travel discovery and location intelligence system that ext
 - Integrated **Google Maps APIs** for location clustering, spatial organization, and interactive route generation.`,
     logo: vamoLogo,
     logoClassName: "object-contain scale-[1.4]",
+    isExpanded: true,
+  },
+  {
+    id: "cassandra",
+    title: "Cassandra — Multi-Agent Smart Contract Auditor",
+    team: "solo",
+    period: {
+      start: "12.2026",
+      end: "12.2026",
+    },
+    link: "https://cassandra-audit.vercel.app",
+    repository: "https://github.com/25Pradnyesh/Cassandra",
+    skills: [
+      "Python",
+      "LangGraph",
+      "AI Agents",
+      "RAG",
+      "MCP",
+      "Qdrant",
+      "Slither",
+      "Solidity",
+      "Static Analysis",
+      "LLM Evals",
+      "GitHub Actions",
+      "React",
+      "TypeScript",
+    ],
+    description: `**Solo Project · Open Source (MIT) · v1.0.0 · 12.2026**
+
+**AI audits you can check line by line.**
+
+An open-source multi-agent auditor for Solidity. Agents must quote the code they checked, and the report shows what was not checked instead of hiding it.
+
+- Orchestrated a **LangGraph state machine**: Slither static analysis, a planner, **six specialist agents fanned out in parallel over 11 bug classes**, then a judge that tries to refute every finding. Per-node retries and error routes turn a failed agent into a reported coverage gap, never a clean result.
+- Designed a **proof-of-check protocol**: to claim it checked a function, an agent must quote a real line from it, and deterministic code matches that quote against the source. In an ablation where function code was cut without telling the agents, false "checked" claims fell from **27 to 6 of 44**.
+- Evaluated on real audited contracts from **EVMbench**: reported **28 of 35 high-severity bugs** that human auditors had confirmed, in 28 files from 16 public audits (95% CI 64–90%, one run each).
+- Built **hybrid retrieval** over Trail of Bits audits and the SWC registry: BGE embeddings in Qdrant plus BM25, merged with reciprocal rank fusion. Fusion lifted **MRR from 0.52 to 0.59** over either method alone on 47 queries, at 57 ms each on CPU.
+- Wrote an **MCP server** that exposes Slither and Foundry on a staged copy of the code, and shipped a **GitHub Action on the Marketplace** with SARIF output for code scanning.
+- Added **model failover** across Codex, Gemini and Claude command-line models, plus an adapter for OpenAI-compatible APIs, backed by 190+ automated tests.
+- Fine-tuned **Qwen2.5-Coder-1.5B with QLoRA** as a bug classifier. It rose from 7 to 30 of 52 but lost to a 37 of 52 majority baseline, so I left it out.`,
+    logo: cassandraLogo,
+    logoClassName: "object-cover",
     isExpanded: true,
   },
   {

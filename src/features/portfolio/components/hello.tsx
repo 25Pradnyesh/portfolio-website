@@ -36,6 +36,12 @@ export function Hello() {
 
         <ul className="space-y-3 pt-1 text-sm/relaxed text-muted-foreground sm:text-[14px]/relaxed">
           <Bullet>
+            <Strong>Built Cassandra solo</Strong>, an open-source smart contract
+            auditor where six LangGraph agents must quote the code they checked.
+            It reported 28 of 35 auditor-confirmed high-severity bugs on real
+            EVMbench contracts.
+          </Bullet>
+          <Bullet>
             <Strong>Built VAMO solo</Strong>, an AI travel discovery app that
             turns social media reels and captions into mapped places, using
             computer vision, NLP and LLMs with a Google Maps route planner.
