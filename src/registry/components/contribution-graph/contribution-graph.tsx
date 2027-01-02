@@ -189,18 +189,19 @@ const getMonthLabels = (
 ): MonthLabel[] => {
   return weeks
     .reduce<MonthLabel[]>((labels, week, weekIndex) => {
-      const firstActivity = week.find((activity) => activity !== undefined)
+      // Name a week by its latest day, so a new month is labeled from its 1st.
+      const lastActivity = week.at(-1)
 
-      if (!firstActivity) {
+      if (!lastActivity) {
         throw new Error(
           `Unexpected error: Week ${weekIndex + 1} is empty: [${week}].`
         )
       }
 
-      const month = monthNames[getMonth(parseISO(firstActivity.date))]
+      const month = monthNames[getMonth(parseISO(lastActivity.date))]
 
       if (!month) {
-        const monthName = new Date(firstActivity.date).toLocaleString("en-US", {
+        const monthName = new Date(lastActivity.date).toLocaleString("en-US", {
           month: "short",
         })
         throw new Error(
@@ -221,10 +222,6 @@ const getMonthLabels = (
 
       if (index === 0) {
         return labels[1] && labels[1].weekIndex - weekIndex >= minWeeks
-      }
-
-      if (index === labels.length - 1) {
-        return weeks.slice(weekIndex).length >= minWeeks
       }
 
       return true
@@ -401,7 +398,10 @@ export const ContributionGraphCalendar = ({
               <text
                 dominantBaseline="hanging"
                 key={weekIndex}
-                x={(blockSize + blockMargin) * weekIndex}
+                // The newest month may be narrower than its label.
+                {...(weeks.length - weekIndex < 3
+                  ? { x: width, textAnchor: "end" }
+                  : { x: (blockSize + blockMargin) * weekIndex })}
               >
                 {label}
               </text>
